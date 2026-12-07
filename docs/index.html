@@ -1,0 +1,377 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#16202f">
+<title>Équipes B2G et Entente</title>
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icone.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="icone.svg">
+<style>
+:root {
+  --fond: #eef1f5;
+  --carte: #ffffff;
+  --encre: #16202f;
+  --encre-douce: #5a6678;
+  --trait: #d7dde6;
+  --victoire: #1d7a4d;
+  --defaite: #b3362b;
+  --nous: #fff3d6;
+  --barre: #16202f;
+  --barre-texte: #f4f6f9;
+  --accent: #e8702a;
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --fond: #0f1620;
+    --carte: #18212f;
+    --encre: #eef1f5;
+    --encre-douce: #9aa6b8;
+    --trait: #2a3547;
+    --victoire: #4cc38a;
+    --defaite: #ff7a6b;
+    --nous: #3a3220;
+    --barre: #0b1119;
+  }
+}
+* { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; }
+body {
+  margin: 0;
+  background: var(--fond);
+  color: var(--encre);
+  font: 16px/1.4 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  padding-bottom: env(safe-area-inset-bottom, 0px);
+}
+header {
+  position: sticky; top: 0; z-index: 5;
+  background: var(--barre); color: var(--barre-texte);
+  padding: calc(env(safe-area-inset-top, 0px) + 12px) 16px 0;
+}
+header::after {
+  content: ""; display: block; height: 5px; margin: 0 -16px;
+  background: linear-gradient(90deg, var(--c1, var(--accent)) 50%, var(--c2, var(--accent)) 50%);
+}
+.haut { display: flex; align-items: center; justify-content: space-between; gap: 12px; }
+.embl { display: flex; flex-shrink: 0; }
+.embl .embleme + .embleme { margin-left: -8px; }
+.embl .embleme { border: 2px solid var(--barre); }
+.embleme { border-radius: 50%; background: #fff; object-fit: contain; flex-shrink: 0; vertical-align: middle; }
+h2 .embleme, .quelle .embleme { margin-right: 7px; }
+header h1 { margin: 0; font-size: 19px; font-weight: 700; letter-spacing: .2px; }
+header .maj { font-size: 12.5px; opacity: .72; margin-top: 2px; }
+nav { display: flex; gap: 4px; margin-top: 10px; }
+nav a {
+  flex: 1; text-align: center; padding: 10px 0 9px;
+  color: var(--barre-texte); text-decoration: none; opacity: .7;
+  border-bottom: 3px solid transparent; font-weight: 600;
+}
+nav a[aria-current="page"] { opacity: 1; border-color: var(--barre-texte); }
+nav a:focus-visible, .ligne:focus-visible, .retour:focus-visible, button:focus-visible {
+  outline: 3px solid var(--accent); outline-offset: -3px;
+}
+main { padding: 14px 14px 40px; max-width: 640px; margin: 0 auto; }
+h2 { font-size: 15px; margin: 22px 2px 8px; color: var(--encre-douce); font-weight: 650; }
+h2:first-child { margin-top: 4px; }
+.pastille { display: inline-block; width: 10px; height: 10px; border-radius: 50%; margin-right: 7px; }
+.liste { background: var(--carte); border-radius: 12px; overflow: hidden; border: 1px solid var(--trait); }
+.ligne {
+  display: flex; align-items: center; gap: 12px; padding: 13px 14px;
+  color: inherit; text-decoration: none; border-top: 1px solid var(--trait);
+}
+.ligne:first-child { border-top: 0; }
+.ligne .texte { flex: 1; min-width: 0; }
+.ligne .titre { font-weight: 650; }
+.ligne .sous { font-size: 13.5px; color: var(--encre-douce); }
+.rang { text-align: right; font-variant-numeric: tabular-nums; }
+.rang b { font-size: 20px; }
+.rang small { display: block; font-size: 12px; color: var(--encre-douce); }
+.match { padding: 12px 14px; border-top: 1px solid var(--trait); }
+.match:first-child { border-top: 0; }
+.match .meta { font-size: 12.5px; color: var(--encre-douce); display: flex; justify-content: space-between; gap: 8px; }
+.match .quelle { font-weight: 650; font-size: 14.5px; margin-top: 3px; }
+.match .quelle .club { font-weight: 400; color: var(--encre-douce); }
+.match .rencontre { display: grid; grid-template-columns: 1fr auto 1fr; gap: 10px; align-items: center; margin-top: 6px; }
+.match .eq { font-size: 15px; line-height: 1.25; }
+.match .eq.ext { text-align: right; }
+.match .eq.nous { font-weight: 700; }
+.score { font-variant-numeric: tabular-nums; font-weight: 800; font-size: 19px; white-space: nowrap; }
+.score.v { color: var(--victoire); }
+.score.d { color: var(--defaite); }
+.score.a { color: var(--encre-douce); font-weight: 600; font-size: 15px; }
+.retour { display: inline-block; margin: 0 0 10px; padding: 6px 4px; color: var(--encre-douce); text-decoration: none; font-weight: 600; }
+.entete-equipe { margin: 0 2px 4px; }
+.entete-equipe h2 { margin: 0; font-size: 21px; color: var(--encre); }
+.entete-equipe p { margin: 2px 0 0; color: var(--encre-douce); font-size: 14px; }
+.defile { overflow-x: auto; }
+table { border-collapse: collapse; width: 100%; font-variant-numeric: tabular-nums; font-size: 14px; }
+th, td { padding: 9px 8px; text-align: right; white-space: nowrap; }
+th { font-size: 12px; color: var(--encre-douce); font-weight: 600; border-bottom: 1px solid var(--trait); }
+td:nth-child(2), th:nth-child(2) { text-align: left; white-space: normal; min-width: 130px; }
+td:first-child, th:first-child { text-align: center; padding-left: 12px; }
+tr.nous td { background: var(--nous); background: color-mix(in srgb, var(--club, #e8702a) 20%, var(--carte)); font-weight: 700; }
+tr + tr td { border-top: 1px solid var(--trait); }
+.vide { padding: 22px 16px; color: var(--encre-douce); text-align: center; }
+.alerte { background: var(--nous); border-radius: 10px; padding: 10px 12px; margin-bottom: 12px; font-size: 14px; }
+span.fin { font-size: 12px; font-weight: 500; color: var(--encre-douce); border: 1px solid var(--trait); border-radius: 8px; padding: 1px 6px; margin-left: 6px; vertical-align: 1px; }
+button.actu {
+  display: block; margin: 22px auto 0; padding: 10px 18px; border-radius: 22px;
+  border: 1px solid var(--trait); background: var(--carte); color: var(--encre); font: inherit; font-weight: 600;
+}
+</style>
+</head>
+<body>
+<header>
+  <div class="haut">
+    <div><h1>Équipes B2G et Entente</h1><div class="maj" id="maj">Chargement…</div></div>
+    <div class="embl" id="embl"></div>
+  </div>
+  <nav aria-label="Sections">
+    <a href="#semaine" id="nav-semaine">Cette semaine</a>
+    <a href="#equipes" id="nav-equipes">Équipes</a>
+  </nav>
+</header>
+<main id="contenu"></main>
+
+<script>
+"use strict";
+let DATA = null;
+const $ = (s) => document.querySelector(s);
+const JOURS = ["dimanche","lundi","mardi","mercredi","jeudi","vendredi","samedi"];
+const MOIS = ["janvier","février","mars","avril","mai","juin","juillet","août","septembre","octobre","novembre","décembre"];
+
+function esc(t) {
+  return String(t ?? "").replace(/[&<>"']/g, (c) => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+}
+function dateLocale(iso) { return iso ? new Date(iso) : null; }
+function jourLong(d) { return `${JOURS[d.getDay()]} ${d.getDate()} ${MOIS[d.getMonth()]}`; }
+function heure(d) { return `${String(d.getHours()).padStart(2,"0")} h ${String(d.getMinutes()).padStart(2,"0")}`; }
+function cleJour(d) { return `${d.getFullYear()}-${d.getMonth()}-${d.getDate()}`; }
+
+function ilYa(iso) {
+  const min = Math.round((Date.now() - new Date(iso)) / 60000);
+  if (min < 2) return "à l’instant";
+  if (min < 60) return `il y a ${min} min`;
+  const h = Math.round(min / 60);
+  if (h < 36) return `il y a ${h} h`;
+  return `il y a ${Math.round(h / 24)} jours`;
+}
+
+function marque(o, taille) {
+  if (o && o.logo) return `<img class="embleme" src="${esc(o.logo)}" width="${taille}" height="${taille}" alt="">`;
+  return `<span class="pastille" style="background:${esc((o && o.couleur) || "#888")}"></span>`;
+}
+
+function appliquerCharte() {
+  const clubs = DATA.clubs || [];
+  const racine = document.documentElement.style;
+  clubs.forEach((c, i) => { if (c.couleur && i < 2) racine.setProperty("--c" + (i + 1), c.couleur); });
+  if (clubs.length === 1 && clubs[0].couleur) racine.setProperty("--c2", clubs[0].couleur);
+  $("#embl").innerHTML = clubs.filter((c) => c.logo).map((c) => marque(c, 40)).join("");
+}
+
+const CATEGORIES = ["U7","U9","U11","U13","U15","U18","U20","Seniors"];
+
+function analyse(t) {
+  const c = t.competition || "";
+  const p = t.poule || "";
+  const cat = (c.match(/\bU\d+\b/i) || [])[0]?.toUpperCase() || (/senior/i.test(c) ? "Seniors" : null);
+  const sexe = /f[ée]minin/i.test(c) ? "F" : /masculin/i.test(c) ? "M" : /mixte/i.test(c) ? "Mixte" : "";
+  const phase = (c.match(/phase\s*(\d)/i) || [])[1] || "";
+  const niveau = (p.match(/\bD(\d)\b/i) || [])[0]?.toUpperCase()
+    || ((c.match(/division\s*(\d)/i) || [])[1] ? "D" + c.match(/division\s*(\d)/i)[1] : "");
+  const poule = (p.match(/poule\s*(\w+)/i) || [])[1] || "";
+  return { cat, sexe, phase, niveau, poule };
+}
+
+function equipeTitre(t) {
+  const a = analyse(t);
+  if (!a.cat) return esc(t.competition || "Équipe");
+  const num = t.numero_equipe && String(t.numero_equipe) !== "1" ? ` (équipe ${esc(t.numero_equipe)})` : "";
+  return `${a.cat} ${a.sexe}`.trim() + num;
+}
+
+function detailEquipe(t) {
+  const a = analyse(t);
+  if (!a.cat) return esc(t.poule || "");
+  return [a.niveau, a.poule ? "Poule " + a.poule : "", a.phase ? "Phase " + a.phase : ""].filter(Boolean).map(esc).join(" · ");
+}
+
+function ordreEquipe(t) {
+  const a = analyse(t);
+  const i = CATEGORIES.indexOf(a.cat);
+  return [i < 0 ? 99 : i, a.sexe, -(Number(a.phase) || 1)];
+}
+
+function termine(t) {
+  return t.matchs.length > 0 && t.matchs.every((m) => m.joue);
+}
+
+let montrerTermines = false;
+
+function nousEnMatch(t, m) {
+  const n = t.nom_equipe;
+  return { dom: n ? m.domicile === n : false, ext: n ? m.exterieur === n : false };
+}
+
+function verdict(t, m) {
+  if (!m.joue) return "a";
+  const { dom, ext } = nousEnMatch(t, m);
+  if (!dom && !ext) return "a";
+  const nous = dom ? m.score_dom : m.score_ext;
+  const eux = dom ? m.score_ext : m.score_dom;
+  return nous > eux ? "v" : nous < eux ? "d" : "a";
+}
+
+function carteMatch(t, m, avecEquipe) {
+  const d = dateLocale(m.date);
+  const quand = d ? `${jourLong(d)}${m.heure_connue && (d.getHours() || d.getMinutes()) ? " · " + heure(d) : ""}` : "Date à confirmer";
+  const { dom, ext } = nousEnMatch(t, m);
+  const score = m.joue
+    ? `<span class="score ${verdict(t, m)}">${m.score_dom} – ${m.score_ext}</span>`
+    : `<span class="score a">à venir</span>`;
+  const journee = m.journee ? `Journée ${m.journee}` : "";
+  const quelle = avecEquipe
+    ? `<div class="quelle">${marque({ logo: t.logo, couleur: t.couleur }, 20)}${equipeTitre(t)}<span class="club"> · ${detailEquipe(t)} · ${esc(t.club.replace(/ Grésivaudan$/, ""))}</span></div>`
+    : "";
+  return `<div class="match">
+    <div class="meta"><span>${esc(quand)}</span><span>${journee}</span></div>
+    ${quelle}
+    <div class="rencontre">
+      <div class="eq ${dom ? "nous" : ""}">${esc(m.domicile)}</div>${score}
+      <div class="eq ext ${ext ? "nous" : ""}">${esc(m.exterieur)}</div>
+    </div></div>`;
+}
+
+function maPosition(t) {
+  const l = t.classement.find((x) => x.nous);
+  return l ? { pos: l.position, sur: t.classement.length } : null;
+}
+
+/* ---------- Vues ---------- */
+function vueSemaine() {
+  const maintenant = new Date();
+  const debut = new Date(maintenant); debut.setDate(debut.getDate() - 4); debut.setHours(0,0,0,0);
+  const fin = new Date(maintenant); fin.setDate(fin.getDate() + 8); fin.setHours(23,59,59,999);
+  const items = [];
+  for (const t of DATA.equipes) {
+    for (const m of t.matchs) {
+      const d = dateLocale(m.date);
+      if (d && d >= debut && d <= fin) items.push({ t, m, d });
+    }
+  }
+  items.sort((a, b) => a.d - b.d);
+  if (!items.length) {
+    return `<div class="liste"><div class="vide">Aucun match dans les jours qui viennent ni les jours passés.</div></div>`;
+  }
+  const passes = items.filter((i) => i.m.joue).reverse();
+  const avenir = items.filter((i) => !i.m.joue);
+  let html = "";
+  if (passes.length) {
+    html += `<h2>Derniers résultats</h2><div class="liste">${passes.map((i) => carteMatch(i.t, i.m, true)).join("")}</div>`;
+  }
+  if (avenir.length) {
+    html += `<h2>À venir</h2><div class="liste">${avenir.map((i) => carteMatch(i.t, i.m, true)).join("")}</div>`;
+  }
+  return html;
+}
+
+function vueEquipes() {
+  let html = "";
+  const nbTermines = DATA.equipes.filter(termine).length;
+  for (const club of DATA.clubs) {
+    const equipes = DATA.equipes
+      .filter((t) => t.club === club.nom && (montrerTermines || !termine(t)))
+      .sort((x, y) => {
+        const ox = ordreEquipe(x), oy = ordreEquipe(y);
+        return ox[0] - oy[0] || String(ox[1]).localeCompare(String(oy[1])) || ox[2] - oy[2];
+      });
+    if (!equipes.length) continue;
+    html += `<h2>${marque(club, 28)}${esc(club.nom)}</h2><div class="liste">`;
+    for (const t of equipes) {
+      const p = maPosition(t);
+      const dernier = [...t.matchs].reverse().find((m) => m.joue);
+      const v = dernier ? verdict(t, dernier) : "";
+      const res = dernier
+        ? `<div class="sous">Dernier : ${dernier.score_dom} – ${dernier.score_ext}${v === "v" ? " (victoire)" : v === "d" ? " (défaite)" : ""}</div>`
+        : "";
+      html += `<a class="ligne" href="#equipe/${encodeURIComponent(t.id)}">
+        <div class="texte"><div class="titre">${equipeTitre(t)}${termine(t) ? ' <span class="fin">terminée</span>' : ""}</div><div class="sous">${detailEquipe(t)}</div>${res}</div>
+        <div class="rang">${p ? `<b>${p.pos}<sup>${p.pos === 1 ? "er" : "e"}</sup></b><small>sur ${p.sur}</small>` : ""}</div>
+      </a>`;
+    }
+    html += `</div>`;
+  }
+  if (nbTermines) {
+    html += `<button class="actu" id="bascule" type="button">${montrerTermines ? "Masquer" : "Afficher"} les phases terminées (${nbTermines})</button>`;
+  }
+  return html || `<div class="liste"><div class="vide">Aucune équipe dans les données.</div></div>`;
+}
+
+function vueEquipe(id) {
+  const t = DATA.equipes.find((x) => x.id === id);
+  if (!t) return `<a class="retour" href="#equipes">‹ Équipes</a><div class="liste"><div class="vide">Équipe introuvable.</div></div>`;
+  const aVenir = t.matchs.filter((m) => !m.joue);
+  const joues = t.matchs.filter((m) => m.joue).reverse();
+  const lignes = t.classement.map((l) => `
+    <tr class="${l.nous ? "nous" : ""}">
+      <td>${l.position}</td><td>${esc(l.equipe)}</td><td>${l.points}</td><td>${l.joues}</td>
+      <td>${l.gagnes}</td><td>${l.perdus}</td><td>${l.diff > 0 ? "+" : ""}${l.diff}</td>
+    </tr>`).join("");
+  return `
+    <a class="retour" href="#equipes">‹ Équipes</a>
+    <div class="entete-equipe"><h2>${marque({ logo: t.logo, couleur: t.couleur }, 34)}${equipeTitre(t)}</h2><p>${esc(t.club)} · ${detailEquipe(t)}</p></div>
+    <h2>Classement</h2>
+    <div class="liste defile" style="--club:${esc(t.couleur || "#e8702a")}">${t.classement.length ? `<table>
+      <thead><tr><th>#</th><th>Équipe</th><th>Pts</th><th>J</th><th>G</th><th>P</th><th>+/-</th></tr></thead>
+      <tbody>${lignes}</tbody></table>` : `<div class="vide">Classement pas encore disponible.</div>`}</div>
+    ${aVenir.length ? `<h2>Prochains matchs</h2><div class="liste">${aVenir.map((m) => carteMatch(t, m, false)).join("")}</div>` : ""}
+    ${joues.length ? `<h2>Résultats</h2><div class="liste">${joues.map((m) => carteMatch(t, m, false)).join("")}</div>` : ""}`;
+}
+
+/* ---------- Routage par hash ---------- */
+function afficher(garderScroll) {
+  if (!DATA) return;
+  const y = window.scrollY;
+  const h = decodeURIComponent(location.hash.slice(1)) || "semaine";
+  const [page, arg] = h.split("/");
+  const actif = page === "equipe" ? "equipes" : page;
+  for (const n of document.querySelectorAll("nav a")) n.removeAttribute("aria-current");
+  const lien = $("#nav-" + actif) || $("#nav-semaine");
+  lien.setAttribute("aria-current", "page");
+  let html = "";
+  if (DATA.erreurs && DATA.erreurs.length) {
+    html += `<div class="alerte">Certaines données n’ont pas pu être mises à jour. Les équipes concernées peuvent manquer.</div>`;
+  }
+  html += page === "equipe" ? vueEquipe(arg) : page === "equipes" ? vueEquipes() : vueSemaine();
+  html += `<button class="actu" id="actu" type="button">Actualiser</button>`;
+  $("#contenu").innerHTML = html;
+  $("#actu").onclick = () => charger(true);
+  const bascule = $("#bascule");
+  if (bascule) bascule.onclick = () => { montrerTermines = !montrerTermines; afficher(true); };
+  window.scrollTo(0, garderScroll === true ? y : 0);
+}
+
+async function charger(force) {
+  try {
+    const rep = await fetch("data.json" + (force ? "?t=" + Date.now() : ""), { cache: force ? "reload" : "default" });
+    if (!rep.ok) throw new Error(rep.status);
+    const DATA_DEJA = DATA !== null;
+    DATA = await rep.json();
+    $("#maj").textContent = `Mis à jour ${ilYa(DATA.genere_le)}`;
+    appliquerCharte();
+    afficher(!!DATA_DEJA);
+  } catch (e) {
+    $("#maj").textContent = "Données indisponibles";
+    $("#contenu").innerHTML = `<div class="liste"><div class="vide">Impossible de charger les résultats. Vérifie ta connexion puis appuie sur Actualiser.<br><br><button class="actu" onclick="charger(true)">Actualiser</button></div></div>`;
+  }
+}
+
+window.addEventListener("hashchange", () => afficher(false));
+document.addEventListener("visibilitychange", () => { if (!document.hidden && DATA) charger(true); });
+if ("serviceWorker" in navigator) navigator.serviceWorker.register("sw.js").catch(() => {});
+charger(false);
+</script>
+</body>
+</html>

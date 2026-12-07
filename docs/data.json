@@ -1,0 +1,2082 @@
+{
+ "genere_le": "2026-12-07T21:35:53+00:00",
+ "clubs": [
+  {
+   "nom": "Basket Goncelin Grésivaudan",
+   "couleur": "#071efd",
+   "logo": "logos/7965.png"
+  },
+  {
+   "nom": "Entente Belledonne Grésivaudan",
+   "couleur": "#084fae",
+   "logo": "logos/200000002677683.jpg"
+  }
+ ],
+ "equipes": [
+  {
+   "id": "200000005363820",
+   "club": "Basket Goncelin Grésivaudan",
+   "couleur": "#071efd",
+   "logo": "logos/7965.png",
+   "competition": "Départementale féminine U11",
+   "sexe": "F",
+   "numero_equipe": "",
+   "poule": "D3 Poule H",
+   "nom_equipe": "BASKET GONCELIN GRESIVAUDAN",
+   "classement": [
+    {
+     "position": 1,
+     "equipe": "BBC EYBENS POISAT",
+     "points": 6,
+     "joues": 3,
+     "gagnes": 3,
+     "perdus": 0,
+     "pour": 74,
+     "contre": 16,
+     "diff": 58,
+     "hors_classement": false,
+     "nous": false
+    },
+    {
+     "position": 2,
+     "equipe": "BASKET GONCELIN GRESIVAUDAN",
+     "points": 5,
+     "joues": 3,
+     "gagnes": 2,
+     "perdus": 1,
+     "pour": 56,
+     "contre": 41,
+     "diff": 15,
+     "hors_classement": false,
+     "nous": true
+    },
+    {
+     "position": 3,
+     "equipe": "ROMANCHE BASKET",
+     "points": 4,
+     "joues": 3,
+     "gagnes": 1,
+     "perdus": 2,
+     "pour": 41,
+     "contre": 67,
+     "diff": -26,
+     "hors_classement": false,
+     "nous": false
+    },
+    {
+     "position": 4,
+     "equipe": "US SASSENAGEOISE",
+     "points": 2,
+     "joues": 3,
+     "gagnes": 0,
+     "perdus": 2,
+     "pour": 22,
+     "contre": 69,
+     "diff": -47,
+     "hors_classement": false,
+     "nous": false
+    }
+   ],
+   "matchs": [
+    {
+     "journee": 1,
+     "date": "2026-09-26T13:00",
+     "heure_connue": true,
+     "domicile": "BASKET GONCELIN GRESIVAUDAN",
+     "exterieur": "US SASSENAGEOISE - 2",
+     "score_dom": 20,
+     "score_ext": 0,
+     "joue": true
+    },
+    {
+     "journee": 2,
+     "date": "2026-10-03T14:00",
+     "heure_connue": true,
+     "domicile": "BBC EYBENS POISAT",
+     "exterieur": "BASKET GONCELIN GRESIVAUDAN",
+     "score_dom": 25,
+     "score_ext": 6,
+     "joue": true
+    },
+    {
+     "journee": 3,
+     "date": "2026-10-10T14:00",
+     "heure_connue": true,
+     "domicile": "BASKET GONCELIN GRESIVAUDAN",
+     "exterieur": "ROMANCHE BASKET",
+     "score_dom": 30,
+     "score_ext": 16,
+     "joue": true
+    }
+   ]
+  },
+  {
+   "id": "200000005363886",
+   "club": "Basket Goncelin Grésivaudan",
+   "couleur": "#071efd",
+   "logo": "logos/7965.png",
+   "competition": "Départementale masculine U11",
+   "sexe": "M",
+   "numero_equipe": "",
+   "poule": "D3 Poule K",
+   "nom_equipe": "BASKET GONCELIN GRESIVAUDAN",
+   "classement": [
+    {
+     "position": 1,
+     "equipe": "ROMANCHE BASKET",
+     "points": 6,
+     "joues": 3,
+     "gagnes": 3,
+     "perdus": 0,
+     "pour": 71,
+     "contre": 35,
+     "diff": 36,
+     "hors_classement": false,
+     "nous": false
+    },
+    {
+     "position": 2,
+     "equipe": "LA TRONCHE MEYLAN CORENC BASKET",
+     "points": 5,
+     "joues": 3,
+     "gagnes": 2,
+     "perdus": 1,
+     "pour": 76,
+     "contre": 54,
+     "diff": 22,
+     "hors_classement": false,
+     "nous": false
+    },
+    {
+     "position": 3,
+     "equipe": "SPORTING CLUB DE GIERES",
+     "points": 4,
+     "joues": 3,
+     "gagnes": 1,
+     "perdus": 2,
+     "pour": 29,
+     "contre": 44,
+     "diff": -15,
+     "hors_classement": false,
+     "nous": false
+    },
+    {
+     "position": 4,
+     "equipe": "BASKET GONCELIN GRESIVAUDAN",
+     "points": 2,
+     "joues": 3,
+     "gagnes": 0,
+     "perdus": 2,
+     "pour": 38,
+     "contre": 81,
+     "diff": -43,
+     "hors_classement": false,
+     "nous": true
+    }
+   ],
+   "matchs": [
+    {
+     "journee": 1,
+     "date": "2026-09-26T14:30",
+     "heure_connue": true,
+     "domicile": "BASKET GONCELIN GRESIVAUDAN",
+     "exterieur": "ROMANCHE BASKET",
+     "score_dom": 12,
+     "score_ext": 27,
+     "joue": true
+    },
+    {
+     "journee": 2,
+     "date": "2026-10-03T13:30",
+     "heure_connue": true,
+     "domicile": "LA TRONCHE MEYLAN CORENC BASKET - 2",
+     "exterieur": "BASKET GONCELIN GRESIVAUDAN",
+     "score_dom": 34,
+     "score_ext": 26,
+     "joue": true
+    },
+    {
+     "journee": 3,
+     "date": "2026-10-10T11:30",
+     "heure_connue": true,
+     "domicile": "SPORTING CLUB DE GIERES - 2",
+     "exterieur": "BASKET GONCELIN GRESIVAUDAN",
+     "score_dom": 20,
+     "score_ext": 0,
+     "joue": true
+    }
+   ]
+  },
+  {
+   "id": "200000005413480",
+   "club": "Basket Goncelin Grésivaudan",
+   "couleur": "#071efd",
+   "logo": "logos/7965.png",
+   "competition": "Départementale masculine U11 - Phase 2",
+   "sexe": "M",
+   "numero_equipe": "",
+   "poule": "D3 Poule AA",
+   "nom_equipe": "BASKET GONCELIN GRESIVAUDAN",
+   "classement": [
+    {
+     "position": 1,
+     "equipe": "GRENOBLE BASKET 38",
+     "points": 6,
+     "joues": 3,
+     "gagnes": 3,
+     "perdus": 0,
+     "pour": 73,
+     "contre": 46,
+     "diff": 27,
+     "hors_classement": false,
+     "nous": false
+    },
+    {
+     "position": 2,
+     "equipe": "GRESIVAUDAN BASKET CLUB",
+     "points": 5,
+     "joues": 3,
+     "gagnes": 2,
+     "perdus": 1,
+     "pour": 64,
+     "contre": 37,
+     "diff": 27,
+     "hors_classement": false,
+     "nous": false
+    },
+    {
+     "position": 3,
+     "equipe": "BASKET GONCELIN GRESIVAUDAN",
+     "points": 5,
+     "joues": 3,
+     "gagnes": 2,
+     "perdus": 1,
+     "pour": 57,
+     "contre": 50,
+     "diff": 7,
+     "hors_classement": false,
+     "nous": true
+    },
+    {
+     "position": 4,
+     "equipe": "BBC EYBENS POISAT",
+     "points": 4,
+     "joues": 3,
+     "gagnes": 1,
+     "perdus": 2,
+     "pour": 66,
+     "contre": 58,
+     "diff": 8,
+     "hors_classement": false,
+     "nous": false
+    },
+    {
+     "position": 5,
+     "equipe": "US SASSENAGEOISE",
+     "points": 4,
+     "joues": 3,
+     "gagnes": 1,
+     "perdus": 2,
+     "pour": 34,
+     "contre": 65,
+     "diff": -31,
+     "hors_classement": false,
+     "nous": false
+    },
+    {
+     "position": 6,
+     "equipe": "SPORTING CLUB DE GIERES",
+     "points": 3,
+     "joues": 3,
+     "gagnes": 0,
+     "perdus": 3,
+     "pour": 35,
+     "contre": 73,
+     "diff": -38,
+     "hors_classement": false,
+     "nous": false
+    }
+   ],
+   "matchs": [
+    {
+     "journee": 1,
+     "date": "2026-11-14T12:30",
+     "heure_connue": true,
+     "domicile": "US SASSENAGEOISE - 2",
+     "exterieur": "BASKET GONCELIN GRESIVAUDAN",
+     "score_dom": 0,
+     "score_ext": 20,
+     "joue": true
+    },
+    {
+     "journee": 2,
+     "date": "2026-11-21T13:00",
+     "heure_connue": true,
+     "domicile": "BASKET GONCELIN GRESIVAUDAN",
+     "exterieur": "BBC EYBENS POISAT - 2",
+     "score_dom": 26,
+     "score_ext": 21,
+     "joue": true
+    },
+    {
+     "journee": 3,
+     "date": "2026-12-05T13:30",
+     "heure_connue": true,
+     "domicile": "GRESIVAUDAN BASKET CLUB - 2",
+     "exterieur": "BASKET GONCELIN GRESIVAUDAN",
+     "score_dom": 29,
+     "score_ext": 11,
+     "joue": true
+    },
+    {
+     "journee": 4,
+     "date": "2026-12-12T16:00",
+     "heure_connue": true,
+     "domicile": "BASKET GONCELIN GRESIVAUDAN",
+     "exterieur": "GRENOBLE BASKET 38 - 2",
+     "score_dom": null,
+     "score_ext": null,
+     "joue": false
+    }
+   ]
+  },
+  {
+   "id": "200000005363996",
+   "club": "Basket Goncelin Grésivaudan",
+   "couleur": "#071efd",
+   "logo": "logos/7965.png",
+   "competition": "Départementale masculine U13",
+   "sexe": "M",
+   "numero_equipe": "",
+   "poule": "D3 Poule G",
+   "nom_equipe": "BASKET GONCELIN GRESIVAUDAN",
+   "classement": [
+    {
+     "position": 1,
+     "equipe": "BBC EYBENS POISAT",
+     "points": 6,
+     "joues": 3,
+     "gagnes": 3,
+     "perdus": 0,
+     "pour": 243,
+     "contre": 62,
+     "diff": 181,
+     "hors_classement": false,
+     "nous": false
+    },
+    {
+     "position": 2,
+     "equipe": "BASKET GONCELIN GRESIVAUDAN",
+     "points": 5,
+     "joues": 3,
+     "gagnes": 2,
+     "perdus": 1,
+     "pour": 204,
+     "contre": 116,
+     "diff": 88,
+     "hors_classement": false,
+     "nous": true
+    },
+    {
+     "position": 3,
+     "equipe": "LA TRONCHE MEYLAN CORENC BASKET",
+     "points": 4,
+     "joues": 3,
+     "gagnes": 1,
+     "perdus": 2,
+     "pour": 61,
+     "contre": 205,
+     "diff": -144,
+     "hors_classement": false,
+     "nous": false
+    },
+    {
+     "position": 4,
+     "equipe": "SPORTING CLUB DE GIERES",
+     "points": 3,
+     "joues": 3,
+     "gagnes": 0,
+     "perdus": 3,
+     "pour": 64,
+     "contre": 189,
+     "diff": -125,
+     "hors_classement": false,
+     "nous": false
+    }
+   ],
+   "matchs": [
+    {
+     "journee": 1,
+     "date": "2026-09-26T13:30",
+     "heure_connue": true,
+     "domicile": "LA TRONCHE MEYLAN CORENC BASKET - 4",
+     "exterieur": "BASKET GONCELIN GRESIVAUDAN",
+     "score_dom": 22,
+     "score_ext": 74,
+     "joue": true
+    },
+    {
+     "journee": 2,
+     "date": "2026-10-03T13:15",
+     "heure_connue": true,
+     "domicile": "BASKET GONCELIN GRESIVAUDAN",
+     "exterieur": "SPORTING CLUB DE GIERES - 2",
+     "score_dom": 106,
+     "score_ext": 15,
+     "joue": true
+    },
+    {
+     "journee": 3,
+     "date": "2026-10-10T15:00",
+     "heure_connue": true,
+     "domicile": "BBC EYBENS POISAT - 3",
+     "exterieur": "BASKET GONCELIN GRESIVAUDAN",
+     "score_dom": 79,
+     "score_ext": 24,
+     "joue": true
+    }
+   ]
+  },
+  {
+   "id": "200000005413296",
+   "club": "Basket Goncelin Grésivaudan",
+   "couleur": "#071efd",
+   "logo": "logos/7965.png",
+   "competition": "Départementale masculine U13 - Phase 2",
+   "sexe": "M",
+   "numero_equipe": "",
+   "poule": "D2 Poule R",
+   "nom_equipe": "BASKET GONCELIN GRESIVAUDAN",
+   "classement": [
+    {
+     "position": 1,
+     "equipe": "ROMANCHE BASKET",
+     "points": 8,
+     "joues": 4,
+     "gagnes": 4,
+     "perdus": 0,
+     "pour": 291,
+     "contre": 128,
+     "diff": 163,
+     "hors_classement": false,
+     "nous": false
+    },
+    {
+     "position": 2,
+     "equipe": "BBC EYBENS POISAT",
+     "points": 7,
+     "joues": 4,
+     "gagnes": 3,
+     "perdus": 1,
+     "pour": 227,
+     "contre": 136,
+     "diff": 91,
+     "hors_classement": false,
+     "nous": false
+    },
+    {
+     "position": 3,
+     "equipe": "SAINT MARTIN D'HERES BASKETBALL",
+     "points": 6,
+     "joues": 4,
+     "gagnes": 2,
+     "perdus": 2,
+     "pour": 167,
+     "contre": 212,
+     "diff": -45,
+     "hors_classement": false,
+     "nous": false
+    },
+    {
+     "position": 4,
+     "equipe": "ASEL ST MARTIN D'URIAGE",
+     "points": 6,
+     "joues": 4,
+     "gagnes": 2,
+     "perdus": 2,
+     "pour": 262,
+     "contre": 159,
+     "diff": 103,
+     "hors_classement": false,
+     "nous": false
+    },
+    {
+     "position": 5,
+     "equipe": "LA TRONCHE MEYLAN CORENC BASKET",
+     "points": 5,
+     "joues": 4,
+     "gagnes": 1,
+     "perdus": 3,
+     "pour": 130,
+     "contre": 236,
+     "diff": -106,
+     "hors_classement": false,
+     "nous": false
+    },
+    {
+     "position": 6,
+     "equipe": "BASKET GONCELIN GRESIVAUDAN",
+     "points": 4,
+     "joues": 4,
+     "gagnes": 0,
+     "perdus": 4,
+     "pour": 135,
+     "contre": 341,
+     "diff": -206,
+     "hors_classement": false,
+     "nous": true
+    }
+   ],
+   "matchs": [
+    {
+     "journee": 1,
+     "date": "2026-11-07T15:30",
+     "heure_connue": true,
+     "domicile": "BASKET GONCELIN GRESIVAUDAN",
+     "exterieur": "BBC EYBENS POISAT - 3",
+     "score_dom": 28,
+     "score_ext": 87,
+     "joue": true
+    },
+    {
+     "journee": 2,
+     "date": "2026-11-14T17:30",
+     "heure_connue": true,
+     "domicile": "ASEL ST MARTIN D'URIAGE",
+     "exterieur": "BASKET GONCELIN GRESIVAUDAN",
+     "score_dom": 113,
+     "score_ext": 25,
+     "joue": true
+    },
+    {
+     "journee": 3,
+     "date": "2026-11-21T18:00",
+     "heure_connue": true,
+     "domicile": "LA TRONCHE MEYLAN CORENC BASKET - 3",
+     "exterieur": "BASKET GONCELIN GRESIVAUDAN",
+     "score_dom": 66,
+     "score_ext": 48,
+     "joue": true
+    },
+    {
+     "journee": 4,
+     "date": "2026-12-05T16:00",
+     "heure_connue": true,
+     "domicile": "BASKET GONCELIN GRESIVAUDAN",
+     "exterieur": "SAINT MARTIN D'HERES BASKETBALL - 1",
+     "score_dom": 34,
+     "score_ext": 75,
+     "joue": true
+    },
+    {
+     "journee": 5,
+     "date": "2026-12-12T16:30",
+     "heure_connue": true,
+     "domicile": "ROMANCHE BASKET",
+     "exterieur": "BASKET GONCELIN GRESIVAUDAN",
+     "score_dom": null,
+     "score_ext": null,
+     "joue": false
+    }
+   ]
+  },
+  {
+   "id": "200000005364071",
+   "club": "Basket Goncelin Grésivaudan",
+   "couleur": "#071efd",
+   "logo": "logos/7965.png",
+   "competition": "Départementale masculine U15",
+   "sexe": "M",
+   "numero_equipe": "",
+   "poule": "D2 Poule B",
+   "nom_equipe": "BASKET GONCELIN GRESIVAUDAN",
+   "classement": [
+    {
+     "position": 1,
+     "equipe": "GRENOBLE BASKET 38",
+     "points": 6,
+     "joues": 3,
+     "gagnes": 3,
+     "perdus": 0,
+     "pour": 240,
+     "contre": 149,
+     "diff": 91,
+     "hors_classement": false,
+     "nous": false
+    },
+    {
+     "position": 2,
+     "equipe": "BASKET GONCELIN GRESIVAUDAN",
+     "points": 4,
+     "joues": 3,
+     "gagnes": 1,
+     "perdus": 2,
+     "pour": 179,
+     "contre": 165,
+     "diff": 14,
+     "hors_classement": false,
+     "nous": true
+    },
+    {
+     "position": 3,
+     "equipe": "SAINT MARTIN D'HERES BASKETBALL",
+     "points": 4,
+     "joues": 3,
+     "gagnes": 1,
+     "perdus": 2,
+     "pour": 138,
+     "contre": 187,
+     "diff": -49,
+     "hors_classement": false,
+     "nous": false
+    },
+    {
+     "position": 4,
+     "equipe": "LA TRONCHE MEYLAN CORENC BASKET",
+     "points": 4,
+     "joues": 3,
+     "gagnes": 1,
+     "perdus": 2,
+     "pour": 149,
+     "contre": 205,
+     "diff": -56,
+     "hors_classement": false,
+     "nous": false
+    }
+   ],
+   "matchs": [
+    {
+     "journee": 1,
+     "date": "2026-09-26T16:00",
+     "heure_connue": true,
+     "domicile": "BASKET GONCELIN GRESIVAUDAN",
+     "exterieur": "LA TRONCHE MEYLAN CORENC BASKET - 3",
+     "score_dom": 81,
+     "score_ext": 36,
+     "joue": true
+    },
+    {
+     "journee": 2,
+     "date": "2026-10-03T15:00",
+     "heure_connue": true,
+     "domicile": "GRENOBLE BASKET 38 - 3",
+     "exterieur": "BASKET GONCELIN GRESIVAUDAN",
+     "score_dom": 72,
+     "score_ext": 61,
+     "joue": true
+    },
+    {
+     "journee": 3,
+     "date": "2026-10-10T16:00",
+     "heure_connue": true,
+     "domicile": "BASKET GONCELIN GRESIVAUDAN",
+     "exterieur": "SAINT MARTIN D'HERES BASKETBALL",
+     "score_dom": 37,
+     "score_ext": 57,
+     "joue": true
+    }
+   ]
+  },
+  {
+   "id": "200000005413094",
+   "club": "Basket Goncelin Grésivaudan",
+   "couleur": "#071efd",
+   "logo": "logos/7965.png",
+   "competition": "Départementale masculine U15 - Phase 2",
+   "sexe": "M",
+   "numero_equipe": "",
+   "poule": "D2 Poule P",
+   "nom_equipe": "BASKET GONCELIN GRESIVAUDAN",
+   "classement": [
+    {
+     "position": 1,
+     "equipe": "BASKET GONCELIN GRESIVAUDAN",
+     "points": 8,
+     "joues": 4,
+     "gagnes": 4,
+     "perdus": 0,
+     "pour": 363,
+     "contre": 141,
+     "diff": 222,
+     "hors_classement": false,
+     "nous": true
+    },
+    {
+     "position": 2,
+     "equipe": "SAINT MARTIN D'HERES BASKETBALL",
+     "points": 8,
+     "joues": 4,
+     "gagnes": 4,
+     "perdus": 0,
+     "pour": 376,
+     "contre": 175,
+     "diff": 201,
+     "hors_classement": false,
+     "nous": false
+    },
+    {
+     "position": 3,
+     "equipe": "ROMANCHE BASKET",
+     "points": 6,
+     "joues": 4,
+     "gagnes": 2,
+     "perdus": 2,
+     "pour": 269,
+     "contre": 223,
+     "diff": 46,
+     "hors_classement": false,
+     "nous": false
+    },
+    {
+     "position": 4,
+     "equipe": "AS TULLINS FURES",
+     "points": 6,
+     "joues": 4,
+     "gagnes": 2,
+     "perdus": 2,
+     "pour": 312,
+     "contre": 282,
+     "diff": 30,
+     "hors_classement": false,
+     "nous": false
+    },
+    {
+     "position": 5,
+     "equipe": "BASKET CLUB EYZIN PINET",
+     "points": 4,
+     "joues": 4,
+     "gagnes": 0,
+     "perdus": 4,
+     "pour": 178,
+     "contre": 283,
+     "diff": -105,
+     "hors_classement": false,
+     "nous": false
+    },
+    {
+     "position": 6,
+     "equipe": "SPORTING CLUB DE GIERES",
+     "points": 4,
+     "joues": 4,
+     "gagnes": 0,
+     "perdus": 4,
+     "pour": 108,
+     "contre": 502,
+     "diff": -394,
+     "hors_classement": false,
+     "nous": false
+    }
+   ],
+   "matchs": [
+    {
+     "journee": 1,
+     "date": "2026-11-07T17:30",
+     "heure_connue": true,
+     "domicile": "BASKET GONCELIN GRESIVAUDAN",
+     "exterieur": "ROMANCHE BASKET",
+     "score_dom": 71,
+     "score_ext": 33,
+     "joue": true
+    },
+    {
+     "journee": 2,
+     "date": "2026-11-14T15:30",
+     "heure_connue": true,
+     "domicile": "IE - BASKET CLUB EYZIN PINET - 2",
+     "exterieur": "BASKET GONCELIN GRESIVAUDAN",
+     "score_dom": 42,
+     "score_ext": 64,
+     "joue": true
+    },
+    {
+     "journee": 3,
+     "date": "2026-11-21T14:30",
+     "heure_connue": true,
+     "domicile": "BASKET GONCELIN GRESIVAUDAN",
+     "exterieur": "AS TULLINS FURES",
+     "score_dom": 105,
+     "score_ext": 43,
+     "joue": true
+    },
+    {
+     "journee": 4,
+     "date": "2026-12-05T14:00",
+     "heure_connue": true,
+     "domicile": "BASKET GONCELIN GRESIVAUDAN",
+     "exterieur": "SPORTING CLUB DE GIERES - 2",
+     "score_dom": 123,
+     "score_ext": 23,
+     "joue": true
+    },
+    {
+     "journee": 5,
+     "date": "2026-12-12T16:15",
+     "heure_connue": true,
+     "domicile": "SAINT MARTIN D'HERES BASKETBALL",
+     "exterieur": "BASKET GONCELIN GRESIVAUDAN",
+     "score_dom": null,
+     "score_ext": null,
+     "joue": false
+    }
+   ]
+  },
+  {
+   "id": "200000005364159",
+   "club": "Basket Goncelin Grésivaudan",
+   "couleur": "#071efd",
+   "logo": "logos/7965.png",
+   "competition": "Départementale masculine U18",
+   "sexe": "M",
+   "numero_equipe": "",
+   "poule": "D2 Poule E",
+   "nom_equipe": "BASKET GONCELIN GRESIVAUDAN",
+   "classement": [
+    {
+     "position": 1,
+     "equipe": "AMICALE BC DOMENE",
+     "points": 6,
+     "joues": 3,
+     "gagnes": 3,
+     "perdus": 0,
+     "pour": 303,
+     "contre": 111,
+     "diff": 192,
+     "hors_classement": false,
+     "nous": false
+    },
+    {
+     "position": 2,
+     "equipe": "BASKET GONCELIN GRESIVAUDAN",
+     "points": 5,
+     "joues": 3,
+     "gagnes": 2,
+     "perdus": 1,
+     "pour": 260,
+     "contre": 198,
+     "diff": 62,
+     "hors_classement": false,
+     "nous": true
+    },
+    {
+     "position": 3,
+     "equipe": "GRESIVAUDAN BASKET CLUB",
+     "points": 4,
+     "joues": 3,
+     "gagnes": 1,
+     "perdus": 2,
+     "pour": 180,
+     "contre": 217,
+     "diff": -37,
+     "hors_classement": false,
+     "nous": false
+    },
+    {
+     "position": 4,
+     "equipe": "BASKET PAYS D'ALLEVARD",
+     "points": 3,
+     "joues": 3,
+     "gagnes": 0,
+     "perdus": 3,
+     "pour": 130,
+     "contre": 347,
+     "diff": -217,
+     "hors_classement": false,
+     "nous": false
+    }
+   ],
+   "matchs": [
+    {
+     "journee": 1,
+     "date": "2026-09-26T18:00",
+     "heure_connue": true,
+     "domicile": "BASKET GONCELIN GRESIVAUDAN",
+     "exterieur": "BASKET PAYS D'ALLEVARD",
+     "score_dom": 126,
+     "score_ext": 49,
+     "joue": true
+    },
+    {
+     "journee": 2,
+     "date": "2026-10-03T15:30",
+     "heure_connue": true,
+     "domicile": "AMICALE BC DOMENE",
+     "exterieur": "BASKET GONCELIN GRESIVAUDAN",
+     "score_dom": 80,
+     "score_ext": 64,
+     "joue": true
+    },
+    {
+     "journee": 3,
+     "date": "2026-10-11T10:00",
+     "heure_connue": true,
+     "domicile": "GRESIVAUDAN BASKET CLUB - 2",
+     "exterieur": "BASKET GONCELIN GRESIVAUDAN",
+     "score_dom": 69,
+     "score_ext": 70,
+     "joue": true
+    }
+   ]
+  },
+  {
+   "id": "200000005412959",
+   "club": "Basket Goncelin Grésivaudan",
+   "couleur": "#071efd",
+   "logo": "logos/7965.png",
+   "competition": "Départementale masculine U18 - Phase 2",
+   "sexe": "M",
+   "numero_equipe": "",
+   "poule": "D2 Poule O",
+   "nom_equipe": "BASKET GONCELIN GRESIVAUDAN",
+   "classement": [
+    {
+     "position": 1,
+     "equipe": "SAINT MARTIN D'HERES BASKETBALL",
+     "points": 8,
+     "joues": 4,
+     "gagnes": 4,
+     "perdus": 0,
+     "pour": 386,
+     "contre": 202,
+     "diff": 184,
+     "hors_classement": false,
+     "nous": false
+    },
+    {
+     "position": 2,
+     "equipe": "BASKET GONCELIN GRESIVAUDAN",
+     "points": 6,
+     "joues": 4,
+     "gagnes": 2,
+     "perdus": 2,
+     "pour": 241,
+     "contre": 303,
+     "diff": -62,
+     "hors_classement": false,
+     "nous": true
+    },
+    {
+     "position": 3,
+     "equipe": "ROMANCHE BASKET",
+     "points": 5,
+     "joues": 3,
+     "gagnes": 2,
+     "perdus": 1,
+     "pour": 238,
+     "contre": 219,
+     "diff": 19,
+     "hors_classement": false,
+     "nous": false
+    },
+    {
+     "position": 4,
+     "equipe": "LA TRONCHE MEYLAN CORENC BASKET",
+     "points": 5,
+     "joues": 3,
+     "gagnes": 2,
+     "perdus": 1,
+     "pour": 213,
+     "contre": 206,
+     "diff": 7,
+     "hors_classement": false,
+     "nous": false
+    },
+    {
+     "position": 5,
+     "equipe": "BBC EYBENS POISAT",
+     "points": 5,
+     "joues": 4,
+     "gagnes": 1,
+     "perdus": 3,
+     "pour": 298,
+     "contre": 341,
+     "diff": -43,
+     "hors_classement": false,
+     "nous": false
+    },
+    {
+     "position": 6,
+     "equipe": "GRESIVAUDAN BASKET CLUB",
+     "points": 4,
+     "joues": 4,
+     "gagnes": 0,
+     "perdus": 4,
+     "pour": 203,
+     "contre": 308,
+     "diff": -105,
+     "hors_classement": false,
+     "nous": false
+    }
+   ],
+   "matchs": [
+    {
+     "journee": 1,
+     "date": "2026-11-08T09:00",
+     "heure_connue": true,
+     "domicile": "BBC EYBENS POISAT - 3",
+     "exterieur": "BASKET GONCELIN GRESIVAUDAN",
+     "score_dom": 67,
+     "score_ext": 89,
+     "joue": true
+    },
+    {
+     "journee": 2,
+     "date": "2026-11-14T16:30",
+     "heure_connue": true,
+     "domicile": "BASKET GONCELIN GRESIVAUDAN",
+     "exterieur": "LA TRONCHE MEYLAN CORENC BASKET - 2",
+     "score_dom": 59,
+     "score_ext": 81,
+     "joue": true
+    },
+    {
+     "journee": 3,
+     "date": "2026-11-21T16:30",
+     "heure_connue": true,
+     "domicile": "BASKET GONCELIN GRESIVAUDAN",
+     "exterieur": "GRESIVAUDAN BASKET CLUB - 2",
+     "score_dom": 52,
+     "score_ext": 40,
+     "joue": true
+    },
+    {
+     "journee": 4,
+     "date": "2026-12-06T09:00",
+     "heure_connue": true,
+     "domicile": "SAINT MARTIN D'HERES BASKETBALL - 1",
+     "exterieur": "BASKET GONCELIN GRESIVAUDAN",
+     "score_dom": 115,
+     "score_ext": 41,
+     "joue": true
+    },
+    {
+     "journee": 5,
+     "date": "2026-12-12T18:00",
+     "heure_connue": true,
+     "domicile": "BASKET GONCELIN GRESIVAUDAN",
+     "exterieur": "ROMANCHE BASKET - 1",
+     "score_dom": null,
+     "score_ext": null,
+     "joue": false
+    }
+   ]
+  },
+  {
+   "id": "200000005341435",
+   "club": "Basket Goncelin Grésivaudan",
+   "couleur": "#071efd",
+   "logo": "logos/7965.png",
+   "competition": "Départementale masculine seniors - Division 2",
+   "sexe": "M",
+   "numero_equipe": "",
+   "poule": "Poule B",
+   "nom_equipe": "BASKET GONCELIN GRESIVAUDAN",
+   "classement": [
+    {
+     "position": 1,
+     "equipe": "SAINT MARTIN D'HERES BASKETBALL",
+     "points": 13,
+     "joues": 8,
+     "gagnes": 5,
+     "perdus": 3,
+     "pour": 564,
+     "contre": 505,
+     "diff": 59,
+     "hors_classement": false,
+     "nous": false
+    },
+    {
+     "position": 2,
+     "equipe": "BASKET GONCELIN GRESIVAUDAN",
+     "points": 12,
+     "joues": 7,
+     "gagnes": 5,
+     "perdus": 2,
+     "pour": 456,
+     "contre": 419,
+     "diff": 37,
+     "hors_classement": false,
+     "nous": true
+    },
+    {
+     "position": 3,
+     "equipe": "US DE ST EGREVE",
+     "points": 11,
+     "joues": 7,
+     "gagnes": 4,
+     "perdus": 3,
+     "pour": 438,
+     "contre": 468,
+     "diff": -30,
+     "hors_classement": false,
+     "nous": false
+    },
+    {
+     "position": 4,
+     "equipe": "SPORTING CLUB DE GIERES",
+     "points": 10,
+     "joues": 7,
+     "gagnes": 3,
+     "perdus": 4,
+     "pour": 356,
+     "contre": 369,
+     "diff": -13,
+     "hors_classement": false,
+     "nous": false
+    },
+    {
+     "position": 5,
+     "equipe": "UNION SEYSSINET FONTAINE BASKET",
+     "points": 7,
+     "joues": 7,
+     "gagnes": 1,
+     "perdus": 5,
+     "pour": 368,
+     "contre": 421,
+     "diff": -53,
+     "hors_classement": false,
+     "nous": false
+    },
+    {
+     "position": 6,
+     "equipe": "GRESIVAUDAN BASKET CLUB",
+     "points": 0,
+     "joues": 0,
+     "gagnes": 0,
+     "perdus": 0,
+     "pour": 0,
+     "contre": 0,
+     "diff": 0,
+     "hors_classement": false,
+     "nous": false
+    }
+   ],
+   "matchs": [
+    {
+     "journee": 1,
+     "date": "2026-09-19T20:30",
+     "heure_connue": true,
+     "domicile": "BASKET GONCELIN GRESIVAUDAN",
+     "exterieur": "SAINT MARTIN D'HERES BASKETBALL - 3",
+     "score_dom": 58,
+     "score_ext": 68,
+     "joue": true
+    },
+    {
+     "journee": 2,
+     "date": "2026-09-27T13:30",
+     "heure_connue": true,
+     "domicile": "GRESIVAUDAN BASKET CLUB",
+     "exterieur": "BASKET GONCELIN GRESIVAUDAN",
+     "score_dom": 39,
+     "score_ext": 87,
+     "joue": true
+    },
+    {
+     "journee": 3,
+     "date": "2026-10-03T20:00",
+     "heure_connue": true,
+     "domicile": "SPORTING CLUB DE GIERES",
+     "exterieur": "BASKET GONCELIN GRESIVAUDAN",
+     "score_dom": 56,
+     "score_ext": 59,
+     "joue": true
+    },
+    {
+     "journee": 4,
+     "date": "2026-10-10T20:30",
+     "heure_connue": true,
+     "domicile": "BASKET GONCELIN GRESIVAUDAN",
+     "exterieur": "US DE ST EGREVE - 3",
+     "score_dom": 84,
+     "score_ext": 60,
+     "joue": true
+    },
+    {
+     "journee": 5,
+     "date": "2026-11-07T20:00",
+     "heure_connue": true,
+     "domicile": "BASKET GONCELIN GRESIVAUDAN",
+     "exterieur": "UNION SEYSSINET FONTAINE BASKET - 2",
+     "score_dom": 71,
+     "score_ext": 59,
+     "joue": true
+    },
+    {
+     "journee": 6,
+     "date": "2026-11-15T17:30",
+     "heure_connue": true,
+     "domicile": "SAINT MARTIN D'HERES BASKETBALL - 3",
+     "exterieur": "BASKET GONCELIN GRESIVAUDAN",
+     "score_dom": 67,
+     "score_ext": 71,
+     "joue": true
+    },
+    {
+     "journee": 7,
+     "date": "2026-11-21T20:30",
+     "heure_connue": true,
+     "domicile": "BASKET GONCELIN GRESIVAUDAN",
+     "exterieur": "GRESIVAUDAN BASKET CLUB",
+     "score_dom": null,
+     "score_ext": null,
+     "joue": false
+    },
+    {
+     "journee": 8,
+     "date": "2026-11-28T20:30",
+     "heure_connue": true,
+     "domicile": "BASKET GONCELIN GRESIVAUDAN",
+     "exterieur": "SPORTING CLUB DE GIERES",
+     "score_dom": 62,
+     "score_ext": 46,
+     "joue": true
+    },
+    {
+     "journee": 9,
+     "date": "2026-12-05T20:30",
+     "heure_connue": true,
+     "domicile": "US DE ST EGREVE - 3",
+     "exterieur": "BASKET GONCELIN GRESIVAUDAN",
+     "score_dom": 63,
+     "score_ext": 51,
+     "joue": true
+    },
+    {
+     "journee": 10,
+     "date": "2026-12-13T13:30",
+     "heure_connue": true,
+     "domicile": "UNION SEYSSINET FONTAINE BASKET - 2",
+     "exterieur": "BASKET GONCELIN GRESIVAUDAN",
+     "score_dom": null,
+     "score_ext": null,
+     "joue": false
+    }
+   ]
+  },
+  {
+   "id": "200000005364196",
+   "club": "Basket Goncelin Grésivaudan",
+   "couleur": "#071efd",
+   "logo": "logos/7965.png",
+   "competition": "Départementale mixte U9",
+   "sexe": "X",
+   "numero_equipe": "",
+   "poule": "Poule A",
+   "nom_equipe": null,
+   "classement": [],
+   "matchs": [
+    {
+     "journee": 1,
+     "date": "2026-10-10T10:30",
+     "heure_connue": true,
+     "domicile": "AMICALE BC DOMENE - 1",
+     "exterieur": "BASKET GONCELIN GRESIVAUDAN",
+     "score_dom": null,
+     "score_ext": null,
+     "joue": false
+    },
+    {
+     "journee": 2,
+     "date": "2026-11-14T13:00",
+     "heure_connue": true,
+     "domicile": "BASKET GONCELIN GRESIVAUDAN",
+     "exterieur": "",
+     "score_dom": null,
+     "score_ext": null,
+     "joue": false
+    },
+    {
+     "journee": 4,
+     "date": "2027-01-09T11:00",
+     "heure_connue": true,
+     "domicile": "LA TRONCHE MEYLAN CORENC BASKET",
+     "exterieur": "BASKET GONCELIN GRESIVAUDAN",
+     "score_dom": null,
+     "score_ext": null,
+     "joue": false
+    },
+    {
+     "journee": 3,
+     "date": "2027-01-16T13:00",
+     "heure_connue": true,
+     "domicile": "BASKET GONCELIN GRESIVAUDAN",
+     "exterieur": "GRESIVAUDAN BASKET CLUB",
+     "score_dom": null,
+     "score_ext": null,
+     "joue": false
+    },
+    {
+     "journee": 5,
+     "date": "2027-01-23T13:00",
+     "heure_connue": true,
+     "domicile": "BASKET GONCELIN GRESIVAUDAN",
+     "exterieur": "SPORTING CLUB DE GIERES",
+     "score_dom": null,
+     "score_ext": null,
+     "joue": false
+    },
+    {
+     "journee": 6,
+     "date": "2027-02-06T11:00",
+     "heure_connue": true,
+     "domicile": "SAINT MARTIN D'HERES BASKETBALL - 1",
+     "exterieur": "BASKET GONCELIN GRESIVAUDAN",
+     "score_dom": null,
+     "score_ext": null,
+     "joue": false
+    },
+    {
+     "journee": 7,
+     "date": "2027-03-06T13:00",
+     "heure_connue": true,
+     "domicile": "BASKET GONCELIN GRESIVAUDAN",
+     "exterieur": "AS LE VERSOUD - 1",
+     "score_dom": null,
+     "score_ext": null,
+     "joue": false
+    },
+    {
+     "journee": 8,
+     "date": "2027-03-20T10:30",
+     "heure_connue": true,
+     "domicile": "BBC EYBENS POISAT",
+     "exterieur": "BASKET GONCELIN GRESIVAUDAN",
+     "score_dom": null,
+     "score_ext": null,
+     "joue": false
+    },
+    {
+     "journee": 9,
+     "date": "2027-04-03T13:00",
+     "heure_connue": true,
+     "domicile": "BASKET GONCELIN GRESIVAUDAN",
+     "exterieur": "UNION SEYSSINET FONTAINE BASKET",
+     "score_dom": null,
+     "score_ext": null,
+     "joue": false
+    }
+   ]
+  },
+  {
+   "id": "200000005364585",
+   "club": "Entente Belledonne Grésivaudan",
+   "couleur": "#084fae",
+   "logo": "logos/200000002677683.jpg",
+   "competition": "Départementale féminine U13",
+   "sexe": "F",
+   "numero_equipe": "",
+   "poule": "D2 Poule A",
+   "nom_equipe": "ENTENTE BELLEDONNE-GRESIVAUDAN",
+   "classement": [
+    {
+     "position": 1,
+     "equipe": "AS LE VERSOUD",
+     "points": 6,
+     "joues": 3,
+     "gagnes": 3,
+     "perdus": 0,
+     "pour": 83,
+     "contre": 43,
+     "diff": 40,
+     "hors_classement": false,
+     "nous": false
+    },
+    {
+     "position": 2,
+     "equipe": "BC LA TRONCHE MEYLAN",
+     "points": 4,
+     "joues": 3,
+     "gagnes": 2,
+     "perdus": 0,
+     "pour": 157,
+     "contre": 53,
+     "diff": 104,
+     "hors_classement": false,
+     "nous": false
+    },
+    {
+     "position": 3,
+     "equipe": "ENTENTE BELLEDONNE-GRESIVAUDAN",
+     "points": 4,
+     "joues": 3,
+     "gagnes": 1,
+     "perdus": 2,
+     "pour": 96,
+     "contre": 144,
+     "diff": -48,
+     "hors_classement": false,
+     "nous": true
+    },
+    {
+     "position": 4,
+     "equipe": "ENTENTE SPORTIVE - SMHEP",
+     "points": 3,
+     "joues": 3,
+     "gagnes": 0,
+     "perdus": 3,
+     "pour": 62,
+     "contre": 158,
+     "diff": -96,
+     "hors_classement": false,
+     "nous": false
+    }
+   ],
+   "matchs": [
+    {
+     "journee": 1,
+     "date": "2026-09-26T14:30",
+     "heure_connue": true,
+     "domicile": "AS LE VERSOUD - 2",
+     "exterieur": "ENTENTE BELLEDONNE-GRESIVAUDAN",
+     "score_dom": 28,
+     "score_ext": 24,
+     "joue": true
+    },
+    {
+     "journee": 2,
+     "date": "2026-10-03T15:15",
+     "heure_connue": true,
+     "domicile": "ENTENTE BELLEDONNE-GRESIVAUDAN",
+     "exterieur": "BC LA TRONCHE MEYLAN - 2",
+     "score_dom": 28,
+     "score_ext": 78,
+     "joue": true
+    },
+    {
+     "journee": 3,
+     "date": "2026-10-10T15:30",
+     "heure_connue": true,
+     "domicile": "ENTENTE BELLEDONNE-GRESIVAUDAN",
+     "exterieur": "ENTENTE SPORTIVE - SMHEP",
+     "score_dom": 44,
+     "score_ext": 38,
+     "joue": true
+    }
+   ]
+  },
+  {
+   "id": "200000005413204",
+   "club": "Entente Belledonne Grésivaudan",
+   "couleur": "#084fae",
+   "logo": "logos/200000002677683.jpg",
+   "competition": "Départementale féminine U13 - Phase 2",
+   "sexe": "F",
+   "numero_equipe": "",
+   "poule": "D2 Poule N",
+   "nom_equipe": "ENTENTE BELLEDONNE-GRESIVAUDAN",
+   "classement": [
+    {
+     "position": 1,
+     "equipe": "CHARTREUSE BASKET CLUB",
+     "points": 8,
+     "joues": 4,
+     "gagnes": 4,
+     "perdus": 0,
+     "pour": 251,
+     "contre": 121,
+     "diff": 130,
+     "hors_classement": false,
+     "nous": false
+    },
+    {
+     "position": 2,
+     "equipe": "AS LE VERSOUD",
+     "points": 7,
+     "joues": 4,
+     "gagnes": 3,
+     "perdus": 1,
+     "pour": 191,
+     "contre": 154,
+     "diff": 37,
+     "hors_classement": false,
+     "nous": false
+    },
+    {
+     "position": 3,
+     "equipe": "PAYS VOIRONNAIS BASKET CLUB",
+     "points": 6,
+     "joues": 4,
+     "gagnes": 2,
+     "perdus": 2,
+     "pour": 107,
+     "contre": 128,
+     "diff": -21,
+     "hors_classement": false,
+     "nous": false
+    },
+    {
+     "position": 4,
+     "equipe": "US SAINT PIERRE DE BRESSIEUX",
+     "points": 6,
+     "joues": 4,
+     "gagnes": 2,
+     "perdus": 2,
+     "pour": 152,
+     "contre": 122,
+     "diff": 30,
+     "hors_classement": false,
+     "nous": false
+    },
+    {
+     "position": 5,
+     "equipe": "ENTENTE BELLEDONNE-GRESIVAUDAN",
+     "points": 5,
+     "joues": 4,
+     "gagnes": 1,
+     "perdus": 3,
+     "pour": 172,
+     "contre": 219,
+     "diff": -47,
+     "hors_classement": false,
+     "nous": true
+    },
+    {
+     "position": 6,
+     "equipe": "AMICALE LAIQUE ECHIROLLES",
+     "points": 3,
+     "joues": 4,
+     "gagnes": 0,
+     "perdus": 3,
+     "pour": 66,
+     "contre": 195,
+     "diff": -129,
+     "hors_classement": false,
+     "nous": false
+    }
+   ],
+   "matchs": [
+    {
+     "journee": 1,
+     "date": "2026-11-07T13:30",
+     "heure_connue": true,
+     "domicile": "ENTENTE BELLEDONNE-GRESIVAUDAN",
+     "exterieur": "US SAINT PIERRE DE BRESSIEUX - 1",
+     "score_dom": 24,
+     "score_ext": 58,
+     "joue": true
+    },
+    {
+     "journee": 2,
+     "date": "2026-11-14T13:00",
+     "heure_connue": true,
+     "domicile": "CHARTREUSE BASKET CLUB",
+     "exterieur": "ENTENTE BELLEDONNE-GRESIVAUDAN",
+     "score_dom": 69,
+     "score_ext": 33,
+     "joue": true
+    },
+    {
+     "journee": 3,
+     "date": "2026-11-21T13:00",
+     "heure_connue": true,
+     "domicile": "AS LE VERSOUD - 3",
+     "exterieur": "ENTENTE BELLEDONNE-GRESIVAUDAN",
+     "score_dom": 74,
+     "score_ext": 41,
+     "joue": true
+    },
+    {
+     "journee": 4,
+     "date": "2026-12-05T13:30",
+     "heure_connue": true,
+     "domicile": "ENTENTE BELLEDONNE-GRESIVAUDAN",
+     "exterieur": "AMICALE LAIQUE ECHIROLLES - 2",
+     "score_dom": 74,
+     "score_ext": 18,
+     "joue": true
+    },
+    {
+     "journee": 5,
+     "date": "2026-12-12T18:00",
+     "heure_connue": true,
+     "domicile": "PAYS VOIRONNAIS BASKET CLUB - 3",
+     "exterieur": "ENTENTE BELLEDONNE-GRESIVAUDAN",
+     "score_dom": null,
+     "score_ext": null,
+     "joue": false
+    }
+   ]
+  },
+  {
+   "id": "200000005364028",
+   "club": "Entente Belledonne Grésivaudan",
+   "couleur": "#084fae",
+   "logo": "logos/200000002677683.jpg",
+   "competition": "Départementale féminine U15",
+   "sexe": "F",
+   "numero_equipe": "",
+   "poule": "D2 Poule A",
+   "nom_equipe": "ENTENTE BELLEDONNE-GRESIVAUDAN",
+   "classement": [
+    {
+     "position": 1,
+     "equipe": "BC LA TRONCHE MEYLAN",
+     "points": 5,
+     "joues": 3,
+     "gagnes": 2,
+     "perdus": 1,
+     "pour": 224,
+     "contre": 105,
+     "diff": 119,
+     "hors_classement": false,
+     "nous": false
+    },
+    {
+     "position": 2,
+     "equipe": "AS LE VERSOUD",
+     "points": 5,
+     "joues": 3,
+     "gagnes": 2,
+     "perdus": 1,
+     "pour": 166,
+     "contre": 116,
+     "diff": 50,
+     "hors_classement": false,
+     "nous": false
+    },
+    {
+     "position": 3,
+     "equipe": "AMICALE LAIQUE ECHIROLLES",
+     "points": 5,
+     "joues": 3,
+     "gagnes": 2,
+     "perdus": 1,
+     "pour": 179,
+     "contre": 144,
+     "diff": 35,
+     "hors_classement": false,
+     "nous": false
+    },
+    {
+     "position": 4,
+     "equipe": "ENTENTE BELLEDONNE-GRESIVAUDAN",
+     "points": 3,
+     "joues": 3,
+     "gagnes": 0,
+     "perdus": 3,
+     "pour": 60,
+     "contre": 264,
+     "diff": -204,
+     "hors_classement": false,
+     "nous": true
+    }
+   ],
+   "matchs": [
+    {
+     "journee": 1,
+     "date": "2026-09-27T09:00",
+     "heure_connue": true,
+     "domicile": "AMICALE LAIQUE ECHIROLLES - 3",
+     "exterieur": "ENTENTE BELLEDONNE-GRESIVAUDAN",
+     "score_dom": 90,
+     "score_ext": 19,
+     "joue": true
+    },
+    {
+     "journee": 2,
+     "date": "2026-10-03T16:30",
+     "heure_connue": true,
+     "domicile": "ENTENTE BELLEDONNE-GRESIVAUDAN",
+     "exterieur": "BC LA TRONCHE MEYLAN - 3",
+     "score_dom": 20,
+     "score_ext": 109,
+     "joue": true
+    },
+    {
+     "journee": 3,
+     "date": "2026-10-10T17:00",
+     "heure_connue": true,
+     "domicile": "ENTENTE BELLEDONNE-GRESIVAUDAN",
+     "exterieur": "AS LE VERSOUD - 2",
+     "score_dom": 21,
+     "score_ext": 65,
+     "joue": true
+    }
+   ]
+  },
+  {
+   "id": "200000005413063",
+   "club": "Entente Belledonne Grésivaudan",
+   "couleur": "#084fae",
+   "logo": "logos/200000002677683.jpg",
+   "competition": "Départementale féminine U15 - Phase 2",
+   "sexe": "F",
+   "numero_equipe": "",
+   "poule": "D3 Poule N",
+   "nom_equipe": "ENTENTE BELLEDONNE-GRESIVAUDAN",
+   "classement": [
+    {
+     "position": 1,
+     "equipe": "CLUB SPORTIF DES 4 ROUTES",
+     "points": 7,
+     "joues": 4,
+     "gagnes": 3,
+     "perdus": 1,
+     "pour": 194,
+     "contre": 156,
+     "diff": 38,
+     "hors_classement": false,
+     "nous": false
+    },
+    {
+     "position": 2,
+     "equipe": "BASKET SAINT MARCELLIN",
+     "points": 5,
+     "joues": 3,
+     "gagnes": 2,
+     "perdus": 1,
+     "pour": 177,
+     "contre": 115,
+     "diff": 62,
+     "hors_classement": false,
+     "nous": false
+    },
+    {
+     "position": 3,
+     "equipe": "TERRES FROIDES BASKET",
+     "points": 4,
+     "joues": 3,
+     "gagnes": 1,
+     "perdus": 2,
+     "pour": 142,
+     "contre": 168,
+     "diff": -26,
+     "hors_classement": false,
+     "nous": false
+    },
+    {
+     "position": 4,
+     "equipe": "ENTENTE BELLEDONNE-GRESIVAUDAN",
+     "points": 4,
+     "joues": 3,
+     "gagnes": 1,
+     "perdus": 2,
+     "pour": 119,
+     "contre": 156,
+     "diff": -37,
+     "hors_classement": false,
+     "nous": true
+    },
+    {
+     "position": 5,
+     "equipe": "ENTENTE SPORTIVE - SMHEP",
+     "points": 4,
+     "joues": 3,
+     "gagnes": 1,
+     "perdus": 2,
+     "pour": 108,
+     "contre": 145,
+     "diff": -37,
+     "hors_classement": false,
+     "nous": false
+    },
+    {
+     "position": 6,
+     "equipe": "?",
+     "points": 0,
+     "joues": 0,
+     "gagnes": 0,
+     "perdus": 0,
+     "pour": 0,
+     "contre": 0,
+     "diff": 0,
+     "hors_classement": false,
+     "nous": false
+    }
+   ],
+   "matchs": [
+    {
+     "journee": 1,
+     "date": "2026-11-07T16:00",
+     "heure_connue": true,
+     "domicile": "ENTENTE BELLEDONNE-GRESIVAUDAN",
+     "exterieur": "",
+     "score_dom": null,
+     "score_ext": null,
+     "joue": false
+    },
+    {
+     "journee": 2,
+     "date": "2026-11-15T09:00",
+     "heure_connue": true,
+     "domicile": "TERRES FROIDES BASKET",
+     "exterieur": "ENTENTE BELLEDONNE-GRESIVAUDAN",
+     "score_dom": 71,
+     "score_ext": 52,
+     "joue": true
+    },
+    {
+     "journee": 3,
+     "date": "2026-11-21T16:00",
+     "heure_connue": true,
+     "domicile": "ENTENTE BELLEDONNE-GRESIVAUDAN",
+     "exterieur": "CLUB SPORTIF DES 4 ROUTES",
+     "score_dom": 31,
+     "score_ext": 55,
+     "joue": true
+    },
+    {
+     "journee": 4,
+     "date": "2026-12-05T15:15",
+     "heure_connue": true,
+     "domicile": "ENTENTE BELLEDONNE-GRESIVAUDAN",
+     "exterieur": "ENTENTE SPORTIVE - SMHEP",
+     "score_dom": 36,
+     "score_ext": 30,
+     "joue": true
+    },
+    {
+     "journee": 5,
+     "date": "2026-12-12T14:30",
+     "heure_connue": true,
+     "domicile": "BASKET SAINT MARCELLIN",
+     "exterieur": "ENTENTE BELLEDONNE-GRESIVAUDAN",
+     "score_dom": null,
+     "score_ext": null,
+     "joue": false
+    }
+   ]
+  },
+  {
+   "id": "200000005364108",
+   "club": "Entente Belledonne Grésivaudan",
+   "couleur": "#084fae",
+   "logo": "logos/200000002677683.jpg",
+   "competition": "Départementale féminine U18",
+   "sexe": "F",
+   "numero_equipe": "",
+   "poule": "D2 Poule A",
+   "nom_equipe": "ENTENTE BELLEDONNE-GRESIVAUDAN",
+   "classement": [
+    {
+     "position": 1,
+     "equipe": "BC LA TRONCHE MEYLAN",
+     "points": 6,
+     "joues": 3,
+     "gagnes": 3,
+     "perdus": 0,
+     "pour": 232,
+     "contre": 52,
+     "diff": 180,
+     "hors_classement": false,
+     "nous": false
+    },
+    {
+     "position": 2,
+     "equipe": "AS LE VERSOUD",
+     "points": 5,
+     "joues": 3,
+     "gagnes": 2,
+     "perdus": 1,
+     "pour": 190,
+     "contre": 144,
+     "diff": 46,
+     "hors_classement": false,
+     "nous": false
+    },
+    {
+     "position": 3,
+     "equipe": "ENTENTE BELLEDONNE-GRESIVAUDAN",
+     "points": 4,
+     "joues": 3,
+     "gagnes": 1,
+     "perdus": 2,
+     "pour": 91,
+     "contre": 252,
+     "diff": -161,
+     "hors_classement": false,
+     "nous": true
+    },
+    {
+     "position": 4,
+     "equipe": "ENTENTE SPORTIVE - SMHEP",
+     "points": 2,
+     "joues": 3,
+     "gagnes": 0,
+     "perdus": 2,
+     "pour": 76,
+     "contre": 141,
+     "diff": -65,
+     "hors_classement": false,
+     "nous": false
+    }
+   ],
+   "matchs": [
+    {
+     "journee": 1,
+     "date": "2026-09-26T20:30",
+     "heure_connue": true,
+     "domicile": "ENTENTE BELLEDONNE-GRESIVAUDAN",
+     "exterieur": "BC LA TRONCHE MEYLAN - 3",
+     "score_dom": 13,
+     "score_ext": 134,
+     "joue": true
+    },
+    {
+     "journee": 2,
+     "date": "2026-10-04T13:00",
+     "heure_connue": true,
+     "domicile": "AS LE VERSOUD - 2",
+     "exterieur": "ENTENTE BELLEDONNE-GRESIVAUDAN",
+     "score_dom": 84,
+     "score_ext": 24,
+     "joue": true
+    },
+    {
+     "journee": 3,
+     "date": "2026-10-10T18:00",
+     "heure_connue": true,
+     "domicile": "ENTENTE BELLEDONNE-GRESIVAUDAN",
+     "exterieur": "ENTENTE SPORTIVE - SMHEP - 2",
+     "score_dom": 54,
+     "score_ext": 34,
+     "joue": true
+    }
+   ]
+  },
+  {
+   "id": "200000005412999",
+   "club": "Entente Belledonne Grésivaudan",
+   "couleur": "#084fae",
+   "logo": "logos/200000002677683.jpg",
+   "competition": "Départementale féminine U18 - Phase 2",
+   "sexe": "F",
+   "numero_equipe": "",
+   "poule": "D3 Poule O",
+   "nom_equipe": "ENTENTE BELLEDONNE-GRESIVAUDAN",
+   "classement": [
+    {
+     "position": 1,
+     "equipe": "UNION SEYSSINET FONTAINE BASKET",
+     "points": 8,
+     "joues": 4,
+     "gagnes": 4,
+     "perdus": 0,
+     "pour": 388,
+     "contre": 124,
+     "diff": 264,
+     "hors_classement": false,
+     "nous": false
+    },
+    {
+     "position": 2,
+     "equipe": "AMICALE LAIQUE ECHIROLLES",
+     "points": 7,
+     "joues": 4,
+     "gagnes": 3,
+     "perdus": 1,
+     "pour": 284,
+     "contre": 192,
+     "diff": 92,
+     "hors_classement": false,
+     "nous": false
+    },
+    {
+     "position": 3,
+     "equipe": "ENTENTE BELLEDONNE-GRESIVAUDAN",
+     "points": 7,
+     "joues": 4,
+     "gagnes": 3,
+     "perdus": 1,
+     "pour": 215,
+     "contre": 208,
+     "diff": 7,
+     "hors_classement": false,
+     "nous": true
+    },
+    {
+     "position": 4,
+     "equipe": "ROMANCHE BASKET",
+     "points": 6,
+     "joues": 4,
+     "gagnes": 2,
+     "perdus": 2,
+     "pour": 341,
+     "contre": 184,
+     "diff": 157,
+     "hors_classement": false,
+     "nous": false
+    },
+    {
+     "position": 5,
+     "equipe": "ENTENTE SPORTIVE - SMHEP",
+     "points": 4,
+     "joues": 4,
+     "gagnes": 0,
+     "perdus": 4,
+     "pour": 146,
+     "contre": 331,
+     "diff": -185,
+     "hors_classement": false,
+     "nous": false
+    },
+    {
+     "position": 6,
+     "equipe": "US DE ST EGREVE",
+     "points": 4,
+     "joues": 4,
+     "gagnes": 0,
+     "perdus": 4,
+     "pour": 63,
+     "contre": 398,
+     "diff": -335,
+     "hors_classement": false,
+     "nous": false
+    }
+   ],
+   "matchs": [
+    {
+     "journee": 2,
+     "date": "2026-11-14T19:00",
+     "heure_connue": true,
+     "domicile": "ENTENTE BELLEDONNE-GRESIVAUDAN",
+     "exterieur": "ENTENTE SPORTIVE - SMHEP - 2",
+     "score_dom": 57,
+     "score_ext": 29,
+     "joue": true
+    },
+    {
+     "journee": 3,
+     "date": "2026-11-21T18:15",
+     "heure_connue": true,
+     "domicile": "US DE ST EGREVE",
+     "exterieur": "ENTENTE BELLEDONNE-GRESIVAUDAN",
+     "score_dom": 19,
+     "score_ext": 67,
+     "joue": true
+    },
+    {
+     "journee": 1,
+     "date": "2026-11-28T18:00",
+     "heure_connue": true,
+     "domicile": "UNION SEYSSINET FONTAINE BASKET",
+     "exterieur": "ENTENTE BELLEDONNE-GRESIVAUDAN",
+     "score_dom": 108,
+     "score_ext": 27,
+     "joue": true
+    },
+    {
+     "journee": 4,
+     "date": "2026-12-05T18:00",
+     "heure_connue": true,
+     "domicile": "ENTENTE BELLEDONNE-GRESIVAUDAN",
+     "exterieur": "ROMANCHE BASKET - 2",
+     "score_dom": 64,
+     "score_ext": 52,
+     "joue": true
+    },
+    {
+     "journee": 5,
+     "date": "2026-12-13T11:00",
+     "heure_connue": true,
+     "domicile": "AMICALE LAIQUE ECHIROLLES",
+     "exterieur": "ENTENTE BELLEDONNE-GRESIVAUDAN",
+     "score_dom": null,
+     "score_ext": null,
+     "joue": false
+    }
+   ]
+  }
+ ],
+ "erreurs": []
+}

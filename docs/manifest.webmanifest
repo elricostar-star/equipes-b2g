@@ -1,0 +1,15 @@
+{
+  "name": "Équipes B2G et Entente",
+  "short_name": "B2G",
+  "description": "Résultats et classements des équipes de Basket Goncelin Grésivaudan et de l'Entente Belledonne Grésivaudan",
+  "lang": "fr",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#16202f",
+  "theme_color": "#16202f",
+  "icons": [
+    { "src": "icone.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" },
+    { "src": "icone.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "maskable" }
+  ]
+}
