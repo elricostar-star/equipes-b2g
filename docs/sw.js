@@ -1,5 +1,5 @@
 // Mode hors-ligne : l'appli s'ouvre toujours, les données sont celles du dernier chargement réussi.
-const VERSION = "v2";
+const VERSION = "v4";
 const COQUILLE = ["./", "index.html", "manifest.webmanifest", "icone.svg"];
 
 self.addEventListener("install", (e) => {
@@ -27,7 +27,14 @@ self.addEventListener("fetch", (e) => {
           caches.open(VERSION).then((c) => c.put("data.json", copie));
           return rep;
         })
-        .catch(() => caches.match("data.json"))
+        .catch(() =>
+          caches.match("data.json").then((enCache) => {
+            if (!enCache) return Response.error();
+            const entetes = new Headers(enCache.headers);
+            entetes.set("X-Hors-Ligne", "1");
+            return new Response(enCache.body, { status: 200, headers: entetes });
+          })
+        )
     );
   } else {
     e.respondWith(

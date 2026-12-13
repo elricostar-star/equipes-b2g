@@ -114,6 +114,8 @@ tr.nous td { background: var(--nous); background: color-mix(in srgb, var(--club,
 tr + tr td { border-top: 1px solid var(--trait); }
 .vide { padding: 22px 16px; color: var(--encre-douce); text-align: center; }
 .alerte { background: var(--nous); border-radius: 10px; padding: 10px 12px; margin-bottom: 12px; font-size: 14px; }
+.info { text-align: center; font-size: 13px; color: var(--encre-douce); margin: 14px 8px 0; line-height: 1.5; }
+button.actu:disabled { opacity: .6; }
 span.fin { font-size: 12px; font-weight: 500; color: var(--encre-douce); border: 1px solid var(--trait); border-radius: 8px; padding: 1px 6px; margin-left: 6px; vertical-align: 1px; }
 button.actu {
   display: block; margin: 22px auto 0; padding: 10px 18px; border-radius: 22px;
@@ -209,6 +211,12 @@ function termine(t) {
 }
 
 let montrerTermines = false;
+let infoActu = "";
+
+function quandFr(iso) {
+  const d = new Date(iso);
+  return isNaN(d) ? "date inconnue" : `${jourLong(d)} à ${heure(d)}`;
+}
 
 function nousEnMatch(t, m) {
   const n = t.nom_equipe;
@@ -346,29 +354,49 @@ function afficher(garderScroll) {
   }
   html += page === "equipe" ? vueEquipe(arg) : page === "equipes" ? vueEquipes() : vueSemaine();
   html += `<button class="actu" id="actu" type="button">Actualiser</button>`;
+  html += `<div class="info" role="status">${infoActu ? esc(infoActu) + "<br>" : ""}Dernière collecte FFBB : ${esc(quandFr(DATA.genere_le))}.<br>Les résultats sont collectés toutes les heures, du samedi 9 h au dimanche 22 h.</div>`;
   $("#contenu").innerHTML = html;
-  $("#actu").onclick = () => charger(true);
+  $("#actu").onclick = async () => {
+    const b = $("#actu");
+    b.disabled = true;
+    b.textContent = "Actualisation…";
+    await charger(true, true);
+  };
   const bascule = $("#bascule");
   if (bascule) bascule.onclick = () => { montrerTermines = !montrerTermines; afficher(true); };
   window.scrollTo(0, garderScroll === true ? y : 0);
 }
 
-async function charger(force) {
+async function charger(force, manuel) {
+  const avant = DATA ? DATA.genere_le : null;
   try {
     const rep = await fetch("data.json" + (force ? "?t=" + Date.now() : ""), { cache: force ? "reload" : "default" });
     if (!rep.ok) throw new Error(rep.status);
     const DATA_DEJA = DATA !== null;
     DATA = await rep.json();
+    if (manuel && rep.headers.get("X-Hors-Ligne")) {
+      infoActu = "Pas de connexion : les dernières données enregistrées restent affichées.";
+    } else if (manuel) {
+      const maintenant = heure(new Date());
+      infoActu = DATA.genere_le !== avant
+        ? `Nouvelles données récupérées à ${maintenant}.`
+        : `Vérifié à ${maintenant} : pas de nouvelle collecte depuis ta dernière consultation.`;
+    }
     $("#maj").textContent = `Mis à jour ${ilYa(DATA.genere_le)}`;
     appliquerCharte();
     afficher(!!DATA_DEJA);
   } catch (e) {
+    if (DATA) {
+      infoActu = "Impossible de joindre le serveur : les dernières données connues restent affichées.";
+      afficher(true);
+      return;
+    }
     $("#maj").textContent = "Données indisponibles";
-    $("#contenu").innerHTML = `<div class="liste"><div class="vide">Impossible de charger les résultats. Vérifie ta connexion puis appuie sur Actualiser.<br><br><button class="actu" onclick="charger(true)">Actualiser</button></div></div>`;
+    $("#contenu").innerHTML = `<div class="liste"><div class="vide">Impossible de charger les résultats. Vérifie ta connexion puis appuie sur Actualiser.<br><br><button class="actu" onclick="charger(true, true)">Actualiser</button></div></div>`;
   }
 }
 
-window.addEventListener("hashchange", () => afficher(false));
+window.addEventListener("hashchange", () => { infoActu = ""; afficher(false); });
 document.addEventListener("visibilitychange", () => { if (!document.hidden && DATA) charger(true); });
 if ("serviceWorker" in navigator) navigator.serviceWorker.register("sw.js").catch(() => {});
 charger(false);
