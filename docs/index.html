@@ -210,6 +210,21 @@ function termine(t) {
   return t.matchs.length > 0 && t.matchs.every((m) => m.joue);
 }
 
+// Une équipe est « d'une phase précédente » seulement si le même club a, pour la même
+// catégorie, une équipe d'une phase plus récente. Sinon elle reste toujours visible,
+// même si tous ses matchs sont joués (par exemple entre deux phases).
+function numPhase(t) {
+  return Number(analyse(t).phase) || 1;
+}
+function cleGroupe(t) {
+  const a = analyse(t);
+  return [t.club, a.cat || t.competition, a.sexe, t.numero_equipe || ""].join("|");
+}
+function estPrecedente(t) {
+  const n = numPhase(t);
+  return DATA.equipes.some((u) => cleGroupe(u) === cleGroupe(t) && numPhase(u) > n);
+}
+
 let montrerTermines = false;
 let infoActu = "";
 
@@ -287,10 +302,10 @@ function vueSemaine() {
 
 function vueEquipes() {
   let html = "";
-  const nbTermines = DATA.equipes.filter(termine).length;
+  const nbPrecedentes = DATA.equipes.filter(estPrecedente).length;
   for (const club of DATA.clubs) {
     const equipes = DATA.equipes
-      .filter((t) => t.club === club.nom && (montrerTermines || !termine(t)))
+      .filter((t) => t.club === club.nom && (montrerTermines || !estPrecedente(t)))
       .sort((x, y) => {
         const ox = ordreEquipe(x), oy = ordreEquipe(y);
         return ox[0] - oy[0] || String(ox[1]).localeCompare(String(oy[1])) || ox[2] - oy[2];
@@ -305,14 +320,14 @@ function vueEquipes() {
         ? `<div class="sous">Dernier : ${dernier.score_dom} – ${dernier.score_ext}${v === "v" ? " (victoire)" : v === "d" ? " (défaite)" : ""}</div>`
         : "";
       html += `<a class="ligne" href="#equipe/${encodeURIComponent(t.id)}">
-        <div class="texte"><div class="titre">${equipeTitre(t)}${termine(t) ? ' <span class="fin">terminée</span>' : ""}</div><div class="sous">${detailEquipe(t)}</div>${res}</div>
+        <div class="texte"><div class="titre">${equipeTitre(t)}${estPrecedente(t) ? ' <span class="fin">phase précédente</span>' : termine(t) ? ' <span class="fin">phase terminée</span>' : ""}</div><div class="sous">${detailEquipe(t)}</div>${res}</div>
         <div class="rang">${p ? `<b>${p.pos}<sup>${p.pos === 1 ? "er" : "e"}</sup></b><small>sur ${p.sur}</small>` : ""}</div>
       </a>`;
     }
     html += `</div>`;
   }
-  if (nbTermines) {
-    html += `<button class="actu" id="bascule" type="button">${montrerTermines ? "Masquer" : "Afficher"} les phases terminées (${nbTermines})</button>`;
+  if (nbPrecedentes) {
+    html += `<button class="actu" id="bascule" type="button">${montrerTermines ? "Masquer" : "Afficher"} les phases précédentes (${nbPrecedentes})</button>`;
   }
   return html || `<div class="liste"><div class="vide">Aucune équipe dans les données.</div></div>`;
 }
