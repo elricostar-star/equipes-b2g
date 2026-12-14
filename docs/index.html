@@ -99,7 +99,7 @@ h2:first-child { margin-top: 4px; }
 .score { font-variant-numeric: tabular-nums; font-weight: 800; font-size: 19px; white-space: nowrap; }
 .score.v { color: var(--victoire); }
 .score.d { color: var(--defaite); }
-.score.a { color: var(--encre-douce); font-weight: 600; font-size: 15px; }
+.score.a { color: var(--encre-douce); font-weight: 600; font-size: 14px; text-align: center; max-width: 92px; line-height: 1.2; white-space: normal; }
 .retour { display: inline-block; margin: 0 0 10px; padding: 6px 4px; color: var(--encre-douce); text-decoration: none; font-weight: 600; }
 .entete-equipe { margin: 0 2px 4px; }
 .entete-equipe h2 { margin: 0; font-size: 21px; color: var(--encre); }
@@ -247,13 +247,19 @@ function verdict(t, m) {
   return nous > eux ? "v" : nous < eux ? "d" : "a";
 }
 
+function enAttente(m) {
+  // Match passé depuis plus de 2 h dont le score n'est pas (encore) dans les données FFBB.
+  const d = dateLocale(m.date);
+  return !m.joue && !!d && Date.now() > d.getTime() + 2 * 3600 * 1000;
+}
+
 function carteMatch(t, m, avecEquipe) {
   const d = dateLocale(m.date);
   const quand = d ? `${jourLong(d)}${m.heure_connue && (d.getHours() || d.getMinutes()) ? " · " + heure(d) : ""}` : "Date à confirmer";
   const { dom, ext } = nousEnMatch(t, m);
   const score = m.joue
     ? `<span class="score ${verdict(t, m)}">${m.score_dom} – ${m.score_ext}</span>`
-    : `<span class="score a">à venir</span>`;
+    : enAttente(m) ? `<span class="score a">résultat en attente</span>` : `<span class="score a">à venir</span>`;
   const journee = m.journee ? `Journée ${m.journee}` : "";
   const quelle = avecEquipe
     ? `<div class="quelle">${marque({ logo: t.logo, couleur: t.couleur }, 20)}${equipeTitre(t)}<span class="club"> · ${detailEquipe(t)} · ${esc(t.club.replace(/ Grésivaudan$/, ""))}</span></div>`
@@ -288,8 +294,8 @@ function vueSemaine() {
   if (!items.length) {
     return `<div class="liste"><div class="vide">Aucun match dans les jours qui viennent ni les jours passés.</div></div>`;
   }
-  const passes = items.filter((i) => i.m.joue).reverse();
-  const avenir = items.filter((i) => !i.m.joue);
+  const passes = items.filter((i) => i.m.joue || enAttente(i.m)).reverse();
+  const avenir = items.filter((i) => !i.m.joue && !enAttente(i.m));
   let html = "";
   if (passes.length) {
     html += `<h2>Derniers résultats</h2><div class="liste">${passes.map((i) => carteMatch(i.t, i.m, true)).join("")}</div>`;
@@ -335,8 +341,8 @@ function vueEquipes() {
 function vueEquipe(id) {
   const t = DATA.equipes.find((x) => x.id === id);
   if (!t) return `<a class="retour" href="#equipes">‹ Équipes</a><div class="liste"><div class="vide">Équipe introuvable.</div></div>`;
-  const aVenir = t.matchs.filter((m) => !m.joue);
-  const joues = t.matchs.filter((m) => m.joue).reverse();
+  const aVenir = t.matchs.filter((m) => !m.joue && !enAttente(m));
+  const joues = t.matchs.filter((m) => m.joue || enAttente(m)).reverse();
   const lignes = t.classement.map((l) => `
     <tr class="${l.nous ? "nous" : ""}">
       <td>${l.position}</td><td>${esc(l.equipe)}</td><td>${l.points}</td><td>${l.joues}</td>
