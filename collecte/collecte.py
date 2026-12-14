@@ -12,7 +12,8 @@ import re
 import sys
 import time
 import unicodedata
-from datetime import datetime, timezone
+from datetime import datetime, timedelta, timezone
+from zoneinfo import ZoneInfo
 from pathlib import Path
 
 import httpx
@@ -160,6 +161,7 @@ def matchs_json(poule, nom_equipe, mots_cles):
         s1, s2 = entier(m.resultatEquipe1), entier(m.resultatEquipe2)
         tous.append(
             {
+                "id": str(m.id),
                 "journee": entier(m.numeroJournee),
                 "date": d.strftime("%Y-%m-%dT%H:%M") if date_connue else None,
                 "heure_connue": bool(date_connue and (d.hour or d.minute)),
@@ -175,6 +177,34 @@ def matchs_json(poule, nom_equipe, mots_cles):
         return exacts
     return [m for m in tous if contient_mot_cle(m["domicile"], mots_cles)
             or contient_mot_cle(m["exterieur"], mots_cles)]
+
+
+def completer_resultats(client, matchs):
+    """Pour les matchs passés encore sans score dans la poule, consulte la fiche du match :
+    elle est parfois à jour avant la liste de la poule."""
+    maintenant = datetime.now(ZoneInfo("Europe/Paris")).replace(tzinfo=None)
+    recuperes = 0
+    for m in matchs:
+        if m["joue"] or not m["date"] or not m.get("id"):
+            continue
+        if datetime.fromisoformat(m["date"]) > maintenant - timedelta(hours=1):
+            continue
+        time.sleep(PAUSE)
+        try:
+            fiche = client.get_rencontre(m["id"])
+        except Exception as exc:  # noqa: BLE001
+            print(f"  ! fiche du match {m['id']} indisponible : {exc}", file=sys.stderr)
+            continue
+        if not fiche:
+            continue
+        s1, s2 = entier(fiche.resultatEquipe1), entier(fiche.resultatEquipe2)
+        if s1 is None or s2 is None:
+            continue
+        if fiche.joue or fiche.validee or (s1 + s2) > 0:
+            m["score_dom"], m["score_ext"], m["joue"] = s1, s2, True
+            recuperes += 1
+            print(f"    score récupéré via la fiche du match : {m['domicile']} {s1}-{s2} {m['exterieur']}")
+    return recuperes
 
 
 def main() -> int:
@@ -210,6 +240,7 @@ def main() -> int:
                 continue
             classement, nom_equipe = classement_json(poule, e.id, mots)
             matchs = matchs_json(poule, nom_equipe, mots)
+            completer_resultats(client, matchs)
             equipes.append(
                 {
                     "id": str(e.id),
