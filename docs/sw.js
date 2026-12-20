@@ -1,5 +1,5 @@
 // Mode hors-ligne : l'appli s'ouvre toujours, les données sont celles du dernier chargement réussi.
-const VERSION = "v6";
+const VERSION = "v7";
 const COQUILLE = ["./", "index.html", "manifest.webmanifest", "icone.svg"];
 
 self.addEventListener("install", (e) => {

@@ -375,7 +375,7 @@ function afficher(garderScroll) {
   }
   html += page === "equipe" ? vueEquipe(arg) : page === "equipes" ? vueEquipes() : vueSemaine();
   html += `<button class="actu" id="actu" type="button">Actualiser</button>`;
-  html += `<div class="info" role="status">${infoActu ? esc(infoActu) + "<br>" : ""}Dernière collecte FFBB : ${esc(quandFr(DATA.genere_le))}.<br>Les résultats sont collectés toutes les heures, du samedi 9 h au dimanche 22 h.</div>`;
+  html += `<div class="info" role="status">${infoActu ? esc(infoActu) + "<br>" : ""}Dernière collecte FFBB : ${esc(quandFr(DATA.genere_le))}.<br>Mise à jour chaque matin, puis après chaque match dès que la FFBB publie le score.</div>`;
   $("#contenu").innerHTML = html;
   $("#actu").onclick = async () => {
     const b = $("#actu");
