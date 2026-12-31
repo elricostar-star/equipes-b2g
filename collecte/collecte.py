@@ -109,13 +109,16 @@ def equipes_du_club(client, club_id, actives):
     engagements = client.get_equipes(int(club_id)) or []
     gardes = []
     for e in engagements:
+        comp = getattr(e, "idCompetition", None)
+        nom_comp = getattr(comp, "nom", None) or "?"
         poule = getattr(e, "idPoule", None)
         if not poule or not getattr(poule, "id", None):
+            print(f"  - ignorée (pas encore de poule à la FFBB) : {nom_comp}")
             continue
-        comp = getattr(e, "idCompetition", None)
         saison = getattr(comp, "saison", None)
         saison_id = str(getattr(saison, "id", "")) if saison else ""
         if actives and saison_id and saison_id not in actives:
+            print(f"  - ignorée (saison non active) : {nom_comp}")
             continue
         gardes.append(e)
     return gardes
@@ -256,7 +259,7 @@ def main() -> int:
                     "matchs": sorted(matchs, key=lambda m: (m["date"] or "9999", m["journee"] or 0)),
                 }
             )
-            print(f"  + {getattr(comp, 'nom', '?')} / {poule.nom} : {len(matchs)} matchs")
+            print(f"  + {getattr(comp, 'nom', '?')} / {poule.nom} : {len(matchs)} matchs, {len(classement)} équipes au classement")
 
     equipes.sort(key=lambda t: (t["club"], t["competition"], str(t["numero_equipe"] or "")))
     sortie = {
