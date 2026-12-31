@@ -355,6 +355,7 @@ function vueEquipe(id) {
     <div class="liste defile" style="--club:${esc(t.couleur || "#e8702a")}">${t.classement.length ? `<table>
       <thead><tr><th>#</th><th>Équipe</th><th>Pts</th><th>J</th><th>G</th><th>P</th><th>+/-</th></tr></thead>
       <tbody>${lignes}</tbody></table>` : `<div class="vide">Classement pas encore disponible.</div>`}</div>
+    ${!t.matchs.length ? `<h2>Matchs</h2><div class="liste"><div class="vide">Aucun match n’est encore enregistré pour cette équipe. Le calendrier apparaîtra dès qu’il sera publié par la FFBB.</div></div>` : ""}
     ${aVenir.length ? `<h2>Prochains matchs</h2><div class="liste">${aVenir.map((m) => carteMatch(t, m, false)).join("")}</div>` : ""}
     ${joues.length ? `<h2>Résultats</h2><div class="liste">${joues.map((m) => carteMatch(t, m, false)).join("")}</div>` : ""}`;
 }
