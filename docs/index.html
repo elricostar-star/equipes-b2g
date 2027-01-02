@@ -116,6 +116,11 @@ tr + tr td { border-top: 1px solid var(--trait); }
 .alerte { background: var(--nous); border-radius: 10px; padding: 10px 12px; margin-bottom: 12px; font-size: 14px; }
 .info { text-align: center; font-size: 13px; color: var(--encre-douce); margin: 14px 8px 0; line-height: 1.5; }
 button.actu:disabled { opacity: .6; }
+@keyframes entree-droite { from { transform: translateX(36px); opacity: 0; } to { transform: none; opacity: 1; } }
+@keyframes entree-gauche { from { transform: translateX(-36px); opacity: 0; } to { transform: none; opacity: 1; } }
+.vers-gauche { animation: entree-droite .22s ease-out; }
+.vers-droite { animation: entree-gauche .22s ease-out; }
+@media (prefers-reduced-motion: reduce) { .vers-gauche, .vers-droite { animation: none; } }
 span.fin { font-size: 12px; font-weight: 500; color: var(--encre-douce); border: 1px solid var(--trait); border-radius: 8px; padding: 1px 6px; margin-left: 6px; vertical-align: 1px; }
 button.actu {
   display: block; margin: 22px auto 0; padding: 10px 18px; border-radius: 22px;
@@ -227,6 +232,7 @@ function estPrecedente(t) {
 
 let montrerTermines = false;
 let infoActu = "";
+let sensGlissement = 0;
 
 function quandFr(iso) {
   const d = new Date(iso);
@@ -387,6 +393,13 @@ function afficher(garderScroll) {
   const bascule = $("#bascule");
   if (bascule) bascule.onclick = () => { montrerTermines = !montrerTermines; afficher(true); };
   window.scrollTo(0, garderScroll === true ? y : 0);
+  if (sensGlissement) {
+    const zone = $("#contenu");
+    zone.classList.remove("vers-gauche", "vers-droite");
+    void zone.offsetWidth;
+    zone.classList.add(sensGlissement > 0 ? "vers-gauche" : "vers-droite");
+    sensGlissement = 0;
+  }
 }
 
 async function charger(force, manuel) {
@@ -417,6 +430,53 @@ async function charger(force, manuel) {
     $("#contenu").innerHTML = `<div class="liste"><div class="vide">Impossible de charger les résultats. Vérifie ta connexion puis appuie sur Actualiser.<br><br><button class="actu" onclick="charger(true, true)">Actualiser</button></div></div>`;
   }
 }
+
+/* ---------- Navigation par balayage ---------- */
+const ORDRE_PAGES = ["semaine", "equipes"];
+let depart = null;
+
+function pageCourante() {
+  return (decodeURIComponent(location.hash.slice(1)) || "semaine").split("/")[0];
+}
+
+function aller(page, sens) {
+  sensGlissement = sens;
+  location.hash = "#" + page;
+}
+
+document.addEventListener("touchstart", (e) => {
+  if (e.touches.length !== 1) { depart = null; return; }
+  const t = e.touches[0];
+  const zone = e.target.closest && e.target.closest(".defile");
+  depart = {
+    x: t.clientX,
+    y: t.clientY,
+    temps: Date.now(),
+    // un tableau plus large que l'écran se fait défiler : on ne change pas de page dans ce cas
+    tableauLarge: !!(zone && zone.scrollWidth > zone.clientWidth),
+    bord: t.clientX < 24 || t.clientX > window.innerWidth - 24, // gestes « retour » du système
+  };
+}, { passive: true });
+
+document.addEventListener("touchcancel", () => { depart = null; }, { passive: true });
+
+document.addEventListener("touchend", (e) => {
+  if (!depart) return;
+  const d = depart;
+  depart = null;
+  if (d.tableauLarge || d.bord) return;
+  const t = e.changedTouches[0];
+  const dx = t.clientX - d.x, dy = t.clientY - d.y;
+  if (Math.abs(dx) < 70 || Math.abs(dx) < Math.abs(dy) * 1.5 || Date.now() - d.temps > 700) return;
+  const page = pageCourante();
+  if (page === "equipe") {            // fiche d'une équipe : balayer vers la droite = retour
+    if (dx > 0) aller("equipes", -1);
+    return;
+  }
+  const i = ORDRE_PAGES.indexOf(page);
+  if (dx < 0 && i >= 0 && i < ORDRE_PAGES.length - 1) aller(ORDRE_PAGES[i + 1], 1);
+  else if (dx > 0 && i > 0) aller(ORDRE_PAGES[i - 1], -1);
+}, { passive: true });
 
 window.addEventListener("hashchange", () => { infoActu = ""; afficher(false); });
 document.addEventListener("visibilitychange", () => { if (!document.hidden && DATA) charger(true); });
